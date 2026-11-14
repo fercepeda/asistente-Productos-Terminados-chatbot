@@ -1,0 +1,46 @@
+texto,intencion,tipo_variacion
+"buenas, ando con una duda",saludo,coloquial
+holaa,saludo,error ortografico
+hasta mañana,despedida,sinonimo
+"me voy, bai",despedida,coloquial
+grax,agradecimiento,abreviatura
+"te pasaste, muy buena info",agradecimiento,coloquial
+no se ni por donde empezar,ayuda,coloquial
+que opciones tengo contigo,ayuda,sin signos
+q es categoria,definicion_categoria,abreviatura
+me explicas el concepto de categoria de producto,definicion_categoria,parafrasis
+categria que significa,definicion_categoria,error ortografico
+que es subcategoria,definicion_subcategoria,sin signos
+subcategoria vs categoria cual es la diferencia,definicion_subcategoria,parafrasis
+sucategoria que es,definicion_subcategoria,error ortografico
+que info ocupas para darme la categoria,campos_referencia,coloquial
+es necesario poner la marca y el sabor,campos_referencia,parafrasis
+cuales son los campos obligatorios del template,campos_referencia,sinonimo
+no viene la subcategoria que busco en la lista,valor_nuevo,parafrasis
+como solicito que agreguen una subcategoria,valor_nuevo,parafrasis
+mi categoria no esta dada de alta,valor_nuevo,sinonimo
+es un six pack con dos sabores diferentes,producto_mixto,marca/termino comercial
+viene un refresco y unas papas en la misma promo,producto_mixto,parafrasis
+combo navideño con galletas y chocolates,producto_mixto,sinonimo
+como le hago para clasificar algo,ejemplo_clasificacion,coloquial
+ponme un ejemplito,ejemplo_clasificacion,coloquial
+ensename como pedirte la clasificacion,ejemplo_clasificacion,sin acentos
+donde va una coca de 600,orientar_clasificacion,marca/termino comercial
+clasifica un monster,orientar_clasificacion,marca/termino comercial
+clasifica agua minral con sabor a limon,orientar_clasificacion,error ortografico
+que categoria tiene una bebida energizante,orientar_clasificacion,sinonimo
+clasifica nectar de durazno,orientar_clasificacion,sin acentos
+clasifica una botella,orientar_clasificacion,descripcion incompleta
+clasifica un producto nuevo,orientar_clasificacion,descripcion incompleta
+y eso con quien lo reviso,area_responsable,seguimiento
+quien tiene la ultima palabra en la clasificacion,area_responsable,parafrasis
+a que equipo se lo paso,area_responsable,coloquial
+te comparto la foto,analizar_imagen,sinonimo
+que envase aparece en la foto,analizar_imagen,parafrasis
+checa la imajen,analizar_imagen,error ortografico
+cuantas preguntas llevo,estadisticas,parafrasis
+dame el resumen,estadisticas,descripcion incompleta
+autoriza el alta en EBX,fuera_alcance,sistema productivo
+cuanto cuesta una coca,fuera_alcance,marca/termino comercial
+pon la clasificacion directo en el sistema,fuera_alcance,parafrasis
+que hora es,fuera_alcance,fuera de dominio

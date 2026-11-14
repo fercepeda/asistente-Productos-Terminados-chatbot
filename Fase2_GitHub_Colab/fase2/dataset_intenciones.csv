@@ -1,0 +1,1687 @@
+texto,intencion,grupo
+"hola, buenos días asistente",saludo,saludo_00
+"hola, buenos dias asistente",saludo,saludo_00
+"oye hola, buenos días asistente",saludo,saludo_00
+"hloa, buenos dias asistente",saludo,saludo_00
+"buenas tardes, ¿me ayudas?",saludo,saludo_01
+"buenas tardes, me ayudas",saludo,saludo_01
+"una pregunta, buenas tardes, ¿me ayudas?",saludo,saludo_01
+"buenas tades, ¿me ayudas?",saludo,saludo_01
+"hola, soy nuevo en esto",saludo,saludo_02
+"por favor hola, soy nuevo en esto",saludo,saludo_02
+"hola, osy nuevo en esto",saludo,saludo_02
+"¿hola, estás disponible?",saludo,saludo_03
+"hola, estas disponible",saludo,saludo_03
+"oiga, ¿hola, estás disponible?",saludo,saludo_03
+"¿hol,a estas disponible?",saludo,saludo_03
+buen día,saludo,saludo_04
+buen dia,saludo,saludo_04
+"disculpa, buen día",saludo,saludo_04
+ben dia,saludo,saludo_04
+holi,saludo,saludo_05
+oye holi,saludo,saludo_05
+hli,saludo,saludo_05
+"hola, empiezo una consulta",saludo,saludo_06
+"oiga, hola, empiezo una consulta",saludo,saludo_06
+"hola, empiezo una consula",saludo,saludo_06
+"qué tal, ¿todo bien?",saludo,saludo_07
+"que tal, todo bien",saludo,saludo_07
+"oiga, qué tal, ¿todo bien?",saludo,saludo_07
+"que tla, ¿todo bien?",saludo,saludo_07
+hola de nuevo,saludo,saludo_08
+"oiga, hola de nuevo",saludo,saludo_08
+hola de nevo,saludo,saludo_08
+"buenas noches, ¿sigues ahí?",saludo,saludo_09
+"buenas noches, sigues ahi",saludo,saludo_09
+"disculpa, buenas noches, ¿sigues ahí?",saludo,saludo_09
+"buenas noches, ¿sigues ahhi?",saludo,saludo_09
+"hola, vengo a preguntar algo",saludo,saludo_10
+"oye hola, vengo a preguntar algo",saludo,saludo_10
+"hola, vegno a preguntar algo",saludo,saludo_10
+saludos cordiales,saludo,saludo_11
+"disculpa, saludos cordiales",saludo,saludo_11
+saludoss cordiales,saludo,saludo_11
+"hola, ¿qué tal tu día?",saludo,saludo_12
+"hola, que tal tu dia",saludo,saludo_12
+"por favor hola, ¿qué tal tu día?",saludo,saludo_12
+"hola, ¿qque tal tu dia?",saludo,saludo_12
+"buenos días, necesito orientación",saludo,saludo_13
+"buenos dias, necesito orientacion",saludo,saludo_13
+"oye buenos días, necesito orientación",saludo,saludo_13
+"buennos dias, necesito orientacion",saludo,saludo_13
+¿qué hubo?,saludo,saludo_14
+que hubo,saludo,saludo_14
+oye ¿qué hubo?,saludo,saludo_14
+¿que hhubo?,saludo,saludo_14
+hola equipo,saludo,saludo_15
+"oiga, hola equipo",saludo,saludo_15
+hola euipo,saludo,saludo_15
+hola,saludo,saludo_16
+"disculpa, hola",saludo,saludo_16
+hoola,saludo,saludo_16
+buenos días,saludo,saludo_17
+buenos dias,saludo,saludo_17
+oye buenos días,saludo,saludo_17
+bueno sdias,saludo,saludo_17
+buenas tardes,saludo,saludo_18
+"oiga, buenas tardes",saludo,saludo_18
+buenas atrdes,saludo,saludo_18
+buenas noches,saludo,saludo_19
+por favor buenas noches,saludo,saludo_19
+bunas noches,saludo,saludo_19
+qué tal,saludo,saludo_20
+que tal,saludo,saludo_20
+por favor qué tal,saludo,saludo_20
+que al,saludo,saludo_20
+"hola, necesito ayuda con un producto",saludo,saludo_21
+"por favor hola, necesito ayuda con un producto",saludo,saludo_21
+"hola, necesito ayuda con un produco",saludo,saludo_21
+hola asistente,saludo,saludo_22
+"disculpa, hola asistente",saludo,saludo_22
+hola assistente,saludo,saludo_22
+"buen día, tengo una duda",saludo,saludo_23
+"buen dia, tengo una duda",saludo,saludo_23
+"una pregunta, buen día, tengo una duda",saludo,saludo_23
+"buen diaa, tengo una duda",saludo,saludo_23
+"hey, ¿cómo estás?",saludo,saludo_24
+"hey, como estas",saludo,saludo_24
+"una pregunta, hey, ¿cómo estás?",saludo,saludo_24
+"hey, ¿cmoo estas?",saludo,saludo_24
+saludos,saludo,saludo_25
+"una pregunta, saludos",saludo,saludo_25
+slaudos,saludo,saludo_25
+"hola, ¿me puedes apoyar?",saludo,saludo_26
+"hola, me puedes apoyar",saludo,saludo_26
+"por favor hola, ¿me puedes apoyar?",saludo,saludo_26
+"hola, ¿me pudes apoyar?",saludo,saludo_26
+qué onda,saludo,saludo_27
+que onda,saludo,saludo_27
+"disculpa, qué onda",saludo,saludo_27
+que onnda,saludo,saludo_27
+"hola, ¿hay alguien?",saludo,saludo_28
+"hola, hay alguien",saludo,saludo_28
+"oiga, hola, ¿hay alguien?",saludo,saludo_28
+"hola, ¿ahy alguien?",saludo,saludo_28
+"buenas, quiero hacer una consulta",saludo,saludo_29
+"una pregunta, buenas, quiero hacer una consulta",saludo,saludo_29
+"buenas, quiero hacer una consuta",saludo,saludo_29
+eso sería todo,despedida,despedida_00
+eso seria todo,despedida,despedida_00
+por favor eso sería todo,despedida,despedida_00
+esso seria todo,despedida,despedida_00
+hasta la próxima,despedida,despedida_01
+hasta la proxima,despedida,despedida_01
+"disculpa, hasta la próxima",despedida,despedida_01
+hasta a proxima,despedida,despedida_01
+me despido,despedida,despedida_02
+por favor me despido,despedida,despedida_02
+me desipdo,despedida,despedida_02
+"adiós, que estés bien",despedida,despedida_03
+"adios, que estes bien",despedida,despedida_03
+"una pregunta, adiós, que estés bien",despedida,despedida_03
+"adio,s que estes bien",despedida,despedida_03
+nos hablamos luego,despedida,despedida_04
+"disculpa, nos hablamos luego",despedida,despedida_04
+nos hablmaos luego,despedida,despedida_04
+"listo, ya me voy",despedida,despedida_05
+"disculpa, listo, ya me voy",despedida,despedida_05
+"listto, ya me voy",despedida,despedida_05
+termina la sesión,despedida,despedida_06
+termina la sesion,despedida,despedida_06
+por favor termina la sesión,despedida,despedida_06
+termnia la sesion,despedida,despedida_06
+finalizar,despedida,despedida_07
+"oiga, finalizar",despedida,despedida_07
+finaliizar,despedida,despedida_07
+cerrar chat,despedida,despedida_08
+"oiga, cerrar chat",despedida,despedida_08
+cerrar caht,despedida,despedida_08
+hasta luego asistente,despedida,despedida_09
+"disculpa, hasta luego asistente",despedida,despedida_09
+hasta luego asstente,despedida,despedida_09
+bye bye,despedida,despedida_10
+por favor bye bye,despedida,despedida_10
+bye be,despedida,despedida_10
+nos vemos mañana,despedida,despedida_11
+nos vemos manana,despedida,despedida_11
+oye nos vemos mañana,despedida,despedida_11
+no vemos manana,despedida,despedida_11
+"ya acabé, adiós",despedida,despedida_12
+"ya acabe, adios",despedida,despedida_12
+"por favor ya acabé, adiós",despedida,despedida_12
+"ya acabe, daios",despedida,despedida_12
+fin de la conversación,despedida,despedida_13
+fin de la conversacion,despedida,despedida_13
+oye fin de la conversación,despedida,despedida_13
+fin de la converssacion,despedida,despedida_13
+"que tengas buen día, adiós",despedida,despedida_14
+"que tengas buen dia, adios",despedida,despedida_14
+"oiga, que tengas buen día, adiós",despedida,despedida_14
+"que tengas buen di,a adios",despedida,despedida_14
+ya me tengo que ir,despedida,despedida_15
+"una pregunta, ya me tengo que ir",despedida,despedida_15
+ya me tengo ue ir,despedida,despedida_15
+adiós,despedida,despedida_16
+adios,despedida,despedida_16
+oye adiós,despedida,despedida_16
+adiso,despedida,despedida_16
+hasta luego,despedida,despedida_17
+"una pregunta, hasta luego",despedida,despedida_17
+hasta lego,despedida,despedida_17
+nos vemos,despedida,despedida_18
+"una pregunta, nos vemos",despedida,despedida_18
+nos vmos,despedida,despedida_18
+"eso es todo, gracias, bye",despedida,despedida_19
+"disculpa, eso es todo, gracias, bye",despedida,despedida_19
+"eos es todo, gracias, bye",despedida,despedida_19
+ya terminé,despedida,despedida_20
+ya termine,despedida,despedida_20
+"una pregunta, ya terminé",despedida,despedida_20
+ya terine,despedida,despedida_20
+me retiro,despedida,despedida_21
+"oiga, me retiro",despedida,despedida_21
+m eretiro,despedida,despedida_21
+hasta pronto,despedida,despedida_22
+"una pregunta, hasta pronto",despedida,despedida_22
+hasta pronot,despedida,despedida_22
+salir,despedida,despedida_23
+por favor salir,despedida,despedida_23
+saalir,despedida,despedida_23
+cierro la conversación,despedida,despedida_24
+cierro la conversacion,despedida,despedida_24
+por favor cierro la conversación,despedida,despedida_24
+cierro la conversacino,despedida,despedida_24
+nos vemos después,despedida,despedida_25
+nos vemos despues,despedida,despedida_25
+oye nos vemos después,despedida,despedida_25
+nos vemos desspues,despedida,despedida_25
+bye,despedida,despedida_26
+"disculpa, bye",despedida,despedida_26
+"ya no tengo más preguntas, hasta luego",despedida,despedida_27
+"ya no tengo mas preguntas, hasta luego",despedida,despedida_27
+"oye ya no tengo más preguntas, hasta luego",despedida,despedida_27
+"ya no ttengo mas preguntas, hasta luego",despedida,despedida_27
+chao,despedida,despedida_28
+"una pregunta, chao",despedida,despedida_28
+cao,despedida,despedida_28
+terminamos por hoy,despedida,despedida_29
+por favor terminamos por hoy,despedida,despedida_29
+terminamos or hoy,despedida,despedida_29
+gracias por todo,agradecimiento,agradecimiento_00
+oye gracias por todo,agradecimiento,agradecimiento_00
+gracias por toddo,agradecimiento,agradecimiento_00
+te lo agradezco mucho,agradecimiento,agradecimiento_01
+oye te lo agradezco mucho,agradecimiento,agradecimiento_01
+te lo aradezco mucho,agradecimiento,agradecimiento_01
+muchísimas gracias,agradecimiento,agradecimiento_02
+muchisimas gracias,agradecimiento,agradecimiento_02
+"disculpa, muchísimas gracias",agradecimiento,agradecimiento_02
+muchisima gracias,agradecimiento,agradecimiento_02
+"qué amable, gracias",agradecimiento,agradecimiento_03
+"que amable, gracias",agradecimiento,agradecimiento_03
+"una pregunta, qué amable, gracias",agradecimiento,agradecimiento_03
+"que amable, rgacias",agradecimiento,agradecimiento_03
+"gracias, quedó claro",agradecimiento,agradecimiento_04
+"gracias, quedo claro",agradecimiento,agradecimiento_04
+"disculpa, gracias, quedó claro",agradecimiento,agradecimiento_04
+"gracais, quedo claro",agradecimiento,agradecimiento_04
+"gracias, eso era lo que buscaba",agradecimiento,agradecimiento_05
+"por favor gracias, eso era lo que buscaba",agradecimiento,agradecimiento_05
+"gracias, eso era lo que buscabba",agradecimiento,agradecimiento_05
+gracias por resolver mi duda,agradecimiento,agradecimiento_06
+"disculpa, gracias por resolver mi duda",agradecimiento,agradecimiento_06
+gracias por resolver mi duad,agradecimiento,agradecimiento_06
+agradecido,agradecimiento,agradecimiento_07
+"una pregunta, agradecido",agradecimiento,agradecimiento_07
+agradeciod,agradecimiento,agradecimiento_07
+gracias crack,agradecimiento,agradecimiento_08
+"disculpa, gracias crack",agradecimiento,agradecimiento_08
+grcias crack,agradecimiento,agradecimiento_08
+se agradece,agradecimiento,agradecimiento_09
+por favor se agradece,agradecimiento,agradecimiento_09
+se aagradece,agradecimiento,agradecimiento_09
+mil gracias por el apoyo,agradecimiento,agradecimiento_10
+oye mil gracias por el apoyo,agradecimiento,agradecimiento_10
+mil gracias por el apoo,agradecimiento,agradecimiento_10
+"gracias, muy claro",agradecimiento,agradecimiento_11
+"oiga, gracias, muy claro",agradecimiento,agradecimiento_11
+"gracas, muy claro",agradecimiento,agradecimiento_11
+ok gracias,agradecimiento,agradecimiento_12
+oye ok gracias,agradecimiento,agradecimiento_12
+ok gracais,agradecimiento,agradecimiento_12
+gracias por explicarme,agradecimiento,agradecimiento_13
+oye gracias por explicarme,agradecimiento,agradecimiento_13
+gracias pr explicarme,agradecimiento,agradecimiento_13
+"todo claro, gracias",agradecimiento,agradecimiento_14
+"oye todo claro, gracias",agradecimiento,agradecimiento_14
+"todo claro, graciaas",agradecimiento,agradecimiento_14
+"genial, muchas gracias",agradecimiento,agradecimiento_15
+"oye genial, muchas gracias",agradecimiento,agradecimiento_15
+"genial, muchas gracis",agradecimiento,agradecimiento_15
+gracias,agradecimiento,agradecimiento_16
+"una pregunta, gracias",agradecimiento,agradecimiento_16
+gracas,agradecimiento,agradecimiento_16
+muchas gracias,agradecimiento,agradecimiento_17
+"oiga, muchas gracias",agradecimiento,agradecimiento_17
+mucahs gracias,agradecimiento,agradecimiento_17
+te agradezco,agradecimiento,agradecimiento_18
+"oiga, te agradezco",agradecimiento,agradecimiento_18
+te agradeco,agradecimiento,agradecimiento_18
+mil gracias,agradecimiento,agradecimiento_19
+"disculpa, mil gracias",agradecimiento,agradecimiento_19
+mil gracas,agradecimiento,agradecimiento_19
+gracias por la ayuda,agradecimiento,agradecimiento_20
+oye gracias por la ayuda,agradecimiento,agradecimiento_20
+grcaias por la ayuda,agradecimiento,agradecimiento_20
+"excelente, gracias",agradecimiento,agradecimiento_21
+"disculpa, excelente, gracias",agradecimiento,agradecimiento_21
+"excelennte, gracias",agradecimiento,agradecimiento_21
+muy amable,agradecimiento,agradecimiento_22
+"disculpa, muy amable",agradecimiento,agradecimiento_22
+muy aamble,agradecimiento,agradecimiento_22
+"perfecto, te lo agradezco",agradecimiento,agradecimiento_23
+"oye perfecto, te lo agradezco",agradecimiento,agradecimiento_23
+"perfcto, te lo agradezco",agradecimiento,agradecimiento_23
+"gracias, me sirvió",agradecimiento,agradecimiento_24
+"gracias, me sirvio",agradecimiento,agradecimiento_24
+"disculpa, gracias, me sirvió",agradecimiento,agradecimiento_24
+"gracias, me sirvvio",agradecimiento,agradecimiento_24
+"qué buena respuesta, gracias",agradecimiento,agradecimiento_25
+"que buena respuesta, gracias",agradecimiento,agradecimiento_25
+"oye qué buena respuesta, gracias",agradecimiento,agradecimiento_25
+"que buena espuesta, gracias",agradecimiento,agradecimiento_25
+gracias por la orientación,agradecimiento,agradecimiento_26
+gracias por la orientacion,agradecimiento,agradecimiento_26
+por favor gracias por la orientación,agradecimiento,agradecimiento_26
+gracias por la orientaacion,agradecimiento,agradecimiento_26
+"súper, gracias",agradecimiento,agradecimiento_27
+"super, gracias",agradecimiento,agradecimiento_27
+"por favor súper, gracias",agradecimiento,agradecimiento_27
+"super, grcias",agradecimiento,agradecimiento_27
+"muy útil, gracias",agradecimiento,agradecimiento_28
+"muy util, gracias",agradecimiento,agradecimiento_28
+"una pregunta, muy útil, gracias",agradecimiento,agradecimiento_28
+"muy util, gacias",agradecimiento,agradecimiento_28
+"va, gracias",agradecimiento,agradecimiento_29
+"oye va, gracias",agradecimiento,agradecimiento_29
+"va, grcaias",agradecimiento,agradecimiento_29
+¿qué cosas sabes hacer?,ayuda,ayuda_00
+que cosas sabes hacer,ayuda,ayuda_00
+oye ¿qué cosas sabes hacer?,ayuda,ayuda_00
+¿qu ecosas sabes hacer?,ayuda,ayuda_00
+necesito ayuda para usarte,ayuda,ayuda_01
+"oiga, necesito ayuda para usarte",ayuda,ayuda_01
+ncesito ayuda para usarte,ayuda,ayuda_01
+¿cuáles son tus funciones?,ayuda,ayuda_02
+cuales son tus funciones,ayuda,ayuda_02
+por favor ¿cuáles son tus funciones?,ayuda,ayuda_02
+¿cuales sson tus funciones?,ayuda,ayuda_02
+dame una guía,ayuda,ayuda_03
+dame una guia,ayuda,ayuda_03
+"disculpa, dame una guía",ayuda,ayuda_03
+dame una gia,ayuda,ayuda_03
+¿qué te puedo preguntar?,ayuda,ayuda_04
+que te puedo preguntar,ayuda,ayuda_04
+"disculpa, ¿qué te puedo preguntar?",ayuda,ayuda_04
+¿qu te puedo preguntar?,ayuda,ayuda_04
+enséñame las opciones disponibles,ayuda,ayuda_05
+ensename las opciones disponibles,ayuda,ayuda_05
+"disculpa, enséñame las opciones disponibles",ayuda,ayuda_05
+ennsename las opciones disponibles,ayuda,ayuda_05
+¿cómo empiezo?,ayuda,ayuda_06
+como empiezo,ayuda,ayuda_06
+"una pregunta, ¿cómo empiezo?",ayuda,ayuda_06
+¿como empieezo?,ayuda,ayuda_06
+instrucciones,ayuda,ayuda_07
+"disculpa, instrucciones",ayuda,ayuda_07
+instruccinoes,ayuda,ayuda_07
+¿qué comandos tienes?,ayuda,ayuda_08
+que comandos tienes,ayuda,ayuda_08
+"disculpa, ¿qué comandos tienes?",ayuda,ayuda_08
+¿que omandos tienes?,ayuda,ayuda_08
+estoy perdido,ayuda,ayuda_09
+"una pregunta, estoy perdido",ayuda,ayuda_09
+esto perdido,ayuda,ayuda_09
+¿me orientas sobre cómo usar el chat?,ayuda,ayuda_10
+me orientas sobre como usar el chat,ayuda,ayuda_10
+"oiga, ¿me orientas sobre cómo usar el chat?",ayuda,ayuda_10
+¿me orientas sobre como usar e lchat?,ayuda,ayuda_10
+lista de temas,ayuda,ayuda_11
+oye lista de temas,ayuda,ayuda_11
+lista d temas,ayuda,ayuda_11
+¿qué tipo de dudas resuelves?,ayuda,ayuda_12
+que tipo de dudas resuelves,ayuda,ayuda_12
+oye ¿qué tipo de dudas resuelves?,ayuda,ayuda_12
+¿que tipo de dudas resuellves?,ayuda,ayuda_12
+opciones,ayuda,ayuda_13
+"oiga, opciones",ayuda,ayuda_13
+opcioes,ayuda,ayuda_13
+no sé cómo usar esto,ayuda,ayuda_14
+no se como usar esto,ayuda,ayuda_14
+oye no sé cómo usar esto,ayuda,ayuda_14
+no se como uar esto,ayuda,ayuda_14
+¿cuál es tu alcance?,ayuda,ayuda_15
+cual es tu alcance,ayuda,ayuda_15
+por favor ¿cuál es tu alcance?,ayuda,ayuda_15
+¿cula es tu alcance?,ayuda,ayuda_15
+ayuda,ayuda,ayuda_16
+oye ayuda,ayuda,ayuda_16
+ayua,ayuda,ayuda_16
+¿qué puedes hacer?,ayuda,ayuda_17
+que puedes hacer,ayuda,ayuda_17
+"disculpa, ¿qué puedes hacer?",ayuda,ayuda_17
+¿qu epuedes hacer?,ayuda,ayuda_17
+¿en qué me puedes ayudar?,ayuda,ayuda_18
+en que me puedes ayudar,ayuda,ayuda_18
+por favor ¿en qué me puedes ayudar?,ayuda,ayuda_18
+¿en uqe me puedes ayudar?,ayuda,ayuda_18
+¿qué preguntas puedo hacerte?,ayuda,ayuda_19
+que preguntas puedo hacerte,ayuda,ayuda_19
+oye ¿qué preguntas puedo hacerte?,ayuda,ayuda_19
+¿que preguntas pudeo hacerte?,ayuda,ayuda_19
+muéstrame las opciones,ayuda,ayuda_20
+muestrame las opciones,ayuda,ayuda_20
+"oiga, muéstrame las opciones",ayuda,ayuda_20
+muestrame las opcionnes,ayuda,ayuda_20
+no sé qué preguntarte,ayuda,ayuda_21
+no se que preguntarte,ayuda,ayuda_21
+"una pregunta, no sé qué preguntarte",ayuda,ayuda_21
+no se que rpeguntarte,ayuda,ayuda_21
+¿cómo funcionas?,ayuda,ayuda_22
+como funcionas,ayuda,ayuda_22
+"una pregunta, ¿cómo funcionas?",ayuda,ayuda_22
+¿como ffuncionas?,ayuda,ayuda_22
+menú,ayuda,ayuda_23
+menu,ayuda,ayuda_23
+"disculpa, menú",ayuda,ayuda_23
+mneu,ayuda,ayuda_23
+¿qué temas conoces?,ayuda,ayuda_24
+que temas conoces,ayuda,ayuda_24
+"una pregunta, ¿qué temas conoces?",ayuda,ayuda_24
+¿que temas cconoces?,ayuda,ayuda_24
+dame las instrucciones de uso,ayuda,ayuda_25
+oye dame las instrucciones de uso,ayuda,ayuda_25
+daame las instrucciones de uso,ayuda,ayuda_25
+¿para qué sirves?,ayuda,ayuda_26
+para que sirves,ayuda,ayuda_26
+"oiga, ¿para qué sirves?",ayuda,ayuda_26
+¿para que sires?,ayuda,ayuda_26
+¿cómo te uso?,ayuda,ayuda_27
+como te uso,ayuda,ayuda_27
+oye ¿cómo te uso?,ayuda,ayuda_27
+¿como t uso?,ayuda,ayuda_27
+quiero ver ejemplos de preguntas,ayuda,ayuda_28
+"oiga, quiero ver ejemplos de preguntas",ayuda,ayuda_28
+quiero ver jemplos de preguntas,ayuda,ayuda_28
+¿qué consultas atiendes?,ayuda,ayuda_29
+que consultas atiendes,ayuda,ayuda_29
+"una pregunta, ¿qué consultas atiendes?",ayuda,ayuda_29
+¿que onsultas atiendes?,ayuda,ayuda_29
+¿qué quiere decir categoría?,definicion_categoria,definicion_categoria_00
+que quiere decir categoria,definicion_categoria,definicion_categoria_00
+"una pregunta, ¿qué quiere decir categoría?",definicion_categoria,definicion_categoria_00
+¿que quiere dcir categoria?,definicion_categoria,definicion_categoria_00
+dame la definición de categoría,definicion_categoria,definicion_categoria_01
+dame la definicion de categoria,definicion_categoria,definicion_categoria_01
+"disculpa, dame la definición de categoría",definicion_categoria,definicion_categoria_01
+dame la definicion de actegoria,definicion_categoria,definicion_categoria_01
+¿categoría es lo mismo que familia?,definicion_categoria,definicion_categoria_02
+categoria es lo mismo que familia,definicion_categoria,definicion_categoria_02
+"una pregunta, ¿categoría es lo mismo que familia?",definicion_categoria,definicion_categoria_02
+¿categoria es lo mismo qu efamilia?,definicion_categoria,definicion_categoria_02
+¿qué es la categoría de un producto terminado?,definicion_categoria,definicion_categoria_03
+que es la categoria de un producto terminado,definicion_categoria,definicion_categoria_03
+"oiga, ¿qué es la categoría de un producto terminado?",definicion_categoria,definicion_categoria_03
+¿qeu es la categoria de un producto terminado?,definicion_categoria,definicion_categoria_03
+explica el campo categoría,definicion_categoria,definicion_categoria_04
+explica el campo categoria,definicion_categoria,definicion_categoria_04
+"oiga, explica el campo categoría",definicion_categoria,definicion_categoria_04
+explica el cmapo categoria,definicion_categoria,definicion_categoria_04
+¿cómo se usa la categoría?,definicion_categoria,definicion_categoria_05
+como se usa la categoria,definicion_categoria,definicion_categoria_05
+oye ¿cómo se usa la categoría?,definicion_categoria,definicion_categoria_05
+¿como see usa la categoria?,definicion_categoria,definicion_categoria_05
+¿qué agrupa la categoría?,definicion_categoria,definicion_categoria_06
+que agrupa la categoria,definicion_categoria,definicion_categoria_06
+oye ¿qué agrupa la categoría?,definicion_categoria,definicion_categoria_06
+¿que argupa la categoria?,definicion_categoria,definicion_categoria_06
+"categoría, ¿qué es?",definicion_categoria,definicion_categoria_07
+"categoria, que es",definicion_categoria,definicion_categoria_07
+"oiga, categoría, ¿qué es?",definicion_categoria,definicion_categoria_07
+"cateegoria, ¿que es?",definicion_categoria,definicion_categoria_07
+¿para qué existe la categoría?,definicion_categoria,definicion_categoria_08
+para que existe la categoria,definicion_categoria,definicion_categoria_08
+"una pregunta, ¿para qué existe la categoría?",definicion_categoria,definicion_categoria_08
+¿para que existe la categria?,definicion_categoria,definicion_categoria_08
+¿qué es categoría en el estándar de datos?,definicion_categoria,definicion_categoria_09
+que es categoria en el estandar de datos,definicion_categoria,definicion_categoria_09
+"una pregunta, ¿qué es categoría en el estándar de datos?",definicion_categoria,definicion_categoria_09
+¿que es caetgoria en el estandar de datos?,definicion_categoria,definicion_categoria_09
+¿puede un producto tener dos categorías?,definicion_categoria,definicion_categoria_10
+puede un producto tener dos categorias,definicion_categoria,definicion_categoria_10
+"una pregunta, ¿puede un producto tener dos categorías?",definicion_categoria,definicion_categoria_10
+¿puede un producto tenner dos categorias?,definicion_categoria,definicion_categoria_10
+quiero entender la categoría,definicion_categoria,definicion_categoria_11
+quiero entender la categoria,definicion_categoria,definicion_categoria_11
+"una pregunta, quiero entender la categoría",definicion_categoria,definicion_categoria_11
+quero entender la categoria,definicion_categoria,definicion_categoria_11
+¿qué tipo de dato es la categoría?,definicion_categoria,definicion_categoria_12
+que tipo de dato es la categoria,definicion_categoria,definicion_categoria_12
+"disculpa, ¿qué tipo de dato es la categoría?",definicion_categoria,definicion_categoria_12
+¿que tipo de ato es la categoria?,definicion_categoria,definicion_categoria_12
+¿qué es el nivel de categoría?,definicion_categoria,definicion_categoria_13
+que es el nivel de categoria,definicion_categoria,definicion_categoria_13
+oye ¿qué es el nivel de categoría?,definicion_categoria,definicion_categoria_13
+¿que es el nive de categoria?,definicion_categoria,definicion_categoria_13
+descríbeme la categoría,definicion_categoria,definicion_categoria_14
+describeme la categoria,definicion_categoria,definicion_categoria_14
+"una pregunta, descríbeme la categoría",definicion_categoria,definicion_categoria_14
+descriebme la categoria,definicion_categoria,definicion_categoria_14
+¿qué agrupación es la categoría?,definicion_categoria,definicion_categoria_15
+que agrupacion es la categoria,definicion_categoria,definicion_categoria_15
+"disculpa, ¿qué agrupación es la categoría?",definicion_categoria,definicion_categoria_15
+¿que agrupacion es la ctaegoria?,definicion_categoria,definicion_categoria_15
+¿qué es una categoría?,definicion_categoria,definicion_categoria_16
+que es una categoria,definicion_categoria,definicion_categoria_16
+"disculpa, ¿qué es una categoría?",definicion_categoria,definicion_categoria_16
+¿que es una ctegoria?,definicion_categoria,definicion_categoria_16
+define categoría,definicion_categoria,definicion_categoria_17
+define categoria,definicion_categoria,definicion_categoria_17
+oye define categoría,definicion_categoria,definicion_categoria_17
+deifne categoria,definicion_categoria,definicion_categoria_17
+¿qué significa categoría?,definicion_categoria,definicion_categoria_18
+que significa categoria,definicion_categoria,definicion_categoria_18
+por favor ¿qué significa categoría?,definicion_categoria,definicion_categoria_18
+¿que significa categoia?,definicion_categoria,definicion_categoria_18
+explícame qué es la categoría,definicion_categoria,definicion_categoria_19
+explicame que es la categoria,definicion_categoria,definicion_categoria_19
+"una pregunta, explícame qué es la categoría",definicion_categoria,definicion_categoria_19
+explicame que es la catgeoria,definicion_categoria,definicion_categoria_19
+¿para qué sirve la categoría de un producto?,definicion_categoria,definicion_categoria_20
+para que sirve la categoria de un producto,definicion_categoria,definicion_categoria_20
+por favor ¿para qué sirve la categoría de un producto?,definicion_categoria,definicion_categoria_20
+¿para que sirve la categoria de un poducto?,definicion_categoria,definicion_categoria_20
+¿cómo se define la categoría de producto terminado?,definicion_categoria,definicion_categoria_21
+como se define la categoria de producto terminado,definicion_categoria,definicion_categoria_21
+oye ¿cómo se define la categoría de producto terminado?,definicion_categoria,definicion_categoria_21
+¿como se define la categorria de producto terminado?,definicion_categoria,definicion_categoria_21
+no entiendo qué es la categoría,definicion_categoria,definicion_categoria_22
+no entiendo que es la categoria,definicion_categoria,definicion_categoria_22
+oye no entiendo qué es la categoría,definicion_categoria,definicion_categoria_22
+no entiendo qu es la categoria,definicion_categoria,definicion_categoria_22
+concepto de categoría,definicion_categoria,definicion_categoria_23
+concepto de categoria,definicion_categoria,definicion_categoria_23
+por favor concepto de categoría,definicion_categoria,definicion_categoria_23
+conceepto de categoria,definicion_categoria,definicion_categoria_23
+¿cuántas categorías puede tener un producto?,definicion_categoria,definicion_categoria_24
+cuantas categorias puede tener un producto,definicion_categoria,definicion_categoria_24
+"oiga, ¿cuántas categorías puede tener un producto?",definicion_categoria,definicion_categoria_24
+¿cuantas categorias puede tener nu producto?,definicion_categoria,definicion_categoria_24
+¿la categoría es obligatoria?,definicion_categoria,definicion_categoria_25
+la categoria es obligatoria,definicion_categoria,definicion_categoria_25
+por favor ¿la categoría es obligatoria?,definicion_categoria,definicion_categoria_25
+¿la categoia es obligatoria?,definicion_categoria,definicion_categoria_25
+dime qué es la categoría en el estándar,definicion_categoria,definicion_categoria_26
+dime que es la categoria en el estandar,definicion_categoria,definicion_categoria_26
+por favor dime qué es la categoría en el estándar,definicion_categoria,definicion_categoria_26
+dime que es la categoria en el estanddar,definicion_categoria,definicion_categoria_26
+¿qué representa el campo categoría?,definicion_categoria,definicion_categoria_27
+que representa el campo categoria,definicion_categoria,definicion_categoria_27
+oye ¿qué representa el campo categoría?,definicion_categoria,definicion_categoria_27
+¿que repersenta el campo categoria?,definicion_categoria,definicion_categoria_27
+significado de categoría,definicion_categoria,definicion_categoria_28
+significado de categoria,definicion_categoria,definicion_categoria_28
+"una pregunta, significado de categoría",definicion_categoria,definicion_categoria_28
+significado de ctaegoria,definicion_categoria,definicion_categoria_28
+¿a qué se refiere categoría?,definicion_categoria,definicion_categoria_29
+a que se refiere categoria,definicion_categoria,definicion_categoria_29
+por favor ¿a qué se refiere categoría?,definicion_categoria,definicion_categoria_29
+¿a que se refere categoria?,definicion_categoria,definicion_categoria_29
+¿qué quiere decir subcategoría?,definicion_subcategoria,definicion_subcategoria_00
+que quiere decir subcategoria,definicion_subcategoria,definicion_subcategoria_00
+oye ¿qué quiere decir subcategoría?,definicion_subcategoria,definicion_subcategoria_00
+¿que quiere deci subcategoria?,definicion_subcategoria,definicion_subcategoria_00
+dame la definición de subcategoría,definicion_subcategoria,definicion_subcategoria_01
+dame la definicion de subcategoria,definicion_subcategoria,definicion_subcategoria_01
+"disculpa, dame la definición de subcategoría",definicion_subcategoria,definicion_subcategoria_01
+dame la deinicion de subcategoria,definicion_subcategoria,definicion_subcategoria_01
+¿cómo se relaciona la subcategoría con la categoría?,definicion_subcategoria,definicion_subcategoria_02
+como se relaciona la subcategoria con la categoria,definicion_subcategoria,definicion_subcategoria_02
+"disculpa, ¿cómo se relaciona la subcategoría con la categoría?",definicion_subcategoria,definicion_subcategoria_02
+¿como se relaciona la subcateegoria con la categoria?,definicion_subcategoria,definicion_subcategoria_02
+explica el campo subcategoría,definicion_subcategoria,definicion_subcategoria_03
+explica el campo subcategoria,definicion_subcategoria,definicion_subcategoria_03
+por favor explica el campo subcategoría,definicion_subcategoria,definicion_subcategoria_03
+explica e campo subcategoria,definicion_subcategoria,definicion_subcategoria_03
+¿qué agrupa la subcategoría?,definicion_subcategoria,definicion_subcategoria_04
+que agrupa la subcategoria,definicion_subcategoria,definicion_subcategoria_04
+por favor ¿qué agrupa la subcategoría?,definicion_subcategoria,definicion_subcategoria_04
+¿que agrupa la subbcategoria?,definicion_subcategoria,definicion_subcategoria_04
+"subcategoría, ¿qué es?",definicion_subcategoria,definicion_subcategoria_05
+"subcategoria, que es",definicion_subcategoria,definicion_subcategoria_05
+"una pregunta, subcategoría, ¿qué es?",definicion_subcategoria,definicion_subcategoria_05
+"subcategoria, ¿qu es?",definicion_subcategoria,definicion_subcategoria_05
+¿para qué existe la subcategoría?,definicion_subcategoria,definicion_subcategoria_06
+para que existe la subcategoria,definicion_subcategoria,definicion_subcategoria_06
+"una pregunta, ¿para qué existe la subcategoría?",definicion_subcategoria,definicion_subcategoria_06
+¿para que exist ela subcategoria?,definicion_subcategoria,definicion_subcategoria_06
+¿qué es subcategoría en el estándar?,definicion_subcategoria,definicion_subcategoria_07
+que es subcategoria en el estandar,definicion_subcategoria,definicion_subcategoria_07
+"oiga, ¿qué es subcategoría en el estándar?",definicion_subcategoria,definicion_subcategoria_07
+¿que es subcategroia en el estandar?,definicion_subcategoria,definicion_subcategoria_07
+¿puede haber dos subcategorías por producto?,definicion_subcategoria,definicion_subcategoria_08
+puede haber dos subcategorias por producto,definicion_subcategoria,definicion_subcategoria_08
+"oiga, ¿puede haber dos subcategorías por producto?",definicion_subcategoria,definicion_subcategoria_08
+¿puede haber dos subcategoias por producto?,definicion_subcategoria,definicion_subcategoria_08
+quiero entender la subcategoría,definicion_subcategoria,definicion_subcategoria_09
+quiero entender la subcategoria,definicion_subcategoria,definicion_subcategoria_09
+oye quiero entender la subcategoría,definicion_subcategoria,definicion_subcategoria_09
+quiero entnder la subcategoria,definicion_subcategoria,definicion_subcategoria_09
+¿qué tan detallada es la subcategoría?,definicion_subcategoria,definicion_subcategoria_10
+que tan detallada es la subcategoria,definicion_subcategoria,definicion_subcategoria_10
+"oiga, ¿qué tan detallada es la subcategoría?",definicion_subcategoria,definicion_subcategoria_10
+¿que tan detllada es la subcategoria?,definicion_subcategoria,definicion_subcategoria_10
+¿la subcategoría va dentro de la categoría?,definicion_subcategoria,definicion_subcategoria_11
+la subcategoria va dentro de la categoria,definicion_subcategoria,definicion_subcategoria_11
+oye ¿la subcategoría va dentro de la categoría?,definicion_subcategoria,definicion_subcategoria_11
+¿la subcategoria va dentro de la cattegoria?,definicion_subcategoria,definicion_subcategoria_11
+descríbeme la subcategoría,definicion_subcategoria,definicion_subcategoria_12
+describeme la subcategoria,definicion_subcategoria,definicion_subcategoria_12
+"una pregunta, descríbeme la subcategoría",definicion_subcategoria,definicion_subcategoria_12
+describeme la sucbategoria,definicion_subcategoria,definicion_subcategoria_12
+¿en qué se diferencia la subcategoría?,definicion_subcategoria,definicion_subcategoria_13
+en que se diferencia la subcategoria,definicion_subcategoria,definicion_subcategoria_13
+"oiga, ¿en qué se diferencia la subcategoría?",definicion_subcategoria,definicion_subcategoria_13
+¿en quee se diferencia la subcategoria?,definicion_subcategoria,definicion_subcategoria_13
+¿qué es el segundo nivel de clasificación?,definicion_subcategoria,definicion_subcategoria_14
+que es el segundo nivel de clasificacion,definicion_subcategoria,definicion_subcategoria_14
+"oiga, ¿qué es el segundo nivel de clasificación?",definicion_subcategoria,definicion_subcategoria_14
+¿que es el segundoo nivel de clasificacion?,definicion_subcategoria,definicion_subcategoria_14
+¿subcategoría es un nivel más específico?,definicion_subcategoria,definicion_subcategoria_15
+subcategoria es un nivel mas especifico,definicion_subcategoria,definicion_subcategoria_15
+oye ¿subcategoría es un nivel más específico?,definicion_subcategoria,definicion_subcategoria_15
+¿subcategoria es un nivel mas espeifico?,definicion_subcategoria,definicion_subcategoria_15
+¿qué es una subcategoría?,definicion_subcategoria,definicion_subcategoria_16
+que es una subcategoria,definicion_subcategoria,definicion_subcategoria_16
+"oiga, ¿qué es una subcategoría?",definicion_subcategoria,definicion_subcategoria_16
+¿que es una subcategorai?,definicion_subcategoria,definicion_subcategoria_16
+define subcategoría,definicion_subcategoria,definicion_subcategoria_17
+define subcategoria,definicion_subcategoria,definicion_subcategoria_17
+por favor define subcategoría,definicion_subcategoria,definicion_subcategoria_17
+define subcateegoria,definicion_subcategoria,definicion_subcategoria_17
+¿qué significa subcategoría?,definicion_subcategoria,definicion_subcategoria_18
+que significa subcategoria,definicion_subcategoria,definicion_subcategoria_18
+oye ¿qué significa subcategoría?,definicion_subcategoria,definicion_subcategoria_18
+¿que significa subcategoriia?,definicion_subcategoria,definicion_subcategoria_18
+explícame la subcategoría,definicion_subcategoria,definicion_subcategoria_19
+explicame la subcategoria,definicion_subcategoria,definicion_subcategoria_19
+"oiga, explícame la subcategoría",definicion_subcategoria,definicion_subcategoria_19
+explicame la usbcategoria,definicion_subcategoria,definicion_subcategoria_19
+¿para qué sirve la subcategoría?,definicion_subcategoria,definicion_subcategoria_20
+para que sirve la subcategoria,definicion_subcategoria,definicion_subcategoria_20
+oye ¿para qué sirve la subcategoría?,definicion_subcategoria,definicion_subcategoria_20
+¿para que sirve la subcategoriia?,definicion_subcategoria,definicion_subcategoria_20
+¿cuál es la diferencia entre categoría y subcategoría?,definicion_subcategoria,definicion_subcategoria_21
+cual es la diferencia entre categoria y subcategoria,definicion_subcategoria,definicion_subcategoria_21
+"oiga, ¿cuál es la diferencia entre categoría y subcategoría?",definicion_subcategoria,definicion_subcategoria_21
+¿cual es la diferencia enrte categoria y subcategoria?,definicion_subcategoria,definicion_subcategoria_21
+no entiendo qué es la subcategoría,definicion_subcategoria,definicion_subcategoria_22
+no entiendo que es la subcategoria,definicion_subcategoria,definicion_subcategoria_22
+"disculpa, no entiendo qué es la subcategoría",definicion_subcategoria,definicion_subcategoria_22
+no entiendo quue es la subcategoria,definicion_subcategoria,definicion_subcategoria_22
+concepto de subcategoría,definicion_subcategoria,definicion_subcategoria_23
+concepto de subcategoria,definicion_subcategoria,definicion_subcategoria_23
+"una pregunta, concepto de subcategoría",definicion_subcategoria,definicion_subcategoria_23
+concepto de subcategria,definicion_subcategoria,definicion_subcategoria_23
+¿la subcategoría depende de la categoría?,definicion_subcategoria,definicion_subcategoria_24
+la subcategoria depende de la categoria,definicion_subcategoria,definicion_subcategoria_24
+por favor ¿la subcategoría depende de la categoría?,definicion_subcategoria,definicion_subcategoria_24
+¿la subcategoria depende de la caetgoria?,definicion_subcategoria,definicion_subcategoria_24
+¿cuántas subcategorías puede tener un producto?,definicion_subcategoria,definicion_subcategoria_25
+cuantas subcategorias puede tener un producto,definicion_subcategoria,definicion_subcategoria_25
+"disculpa, ¿cuántas subcategorías puede tener un producto?",definicion_subcategoria,definicion_subcategoria_25
+¿cuantas subcaetgorias puede tener un producto?,definicion_subcategoria,definicion_subcategoria_25
+¿qué representa el campo subcategoría?,definicion_subcategoria,definicion_subcategoria_26
+que representa el campo subcategoria,definicion_subcategoria,definicion_subcategoria_26
+"oiga, ¿qué representa el campo subcategoría?",definicion_subcategoria,definicion_subcategoria_26
+¿que represennta el campo subcategoria?,definicion_subcategoria,definicion_subcategoria_26
+significado de subcategoría,definicion_subcategoria,definicion_subcategoria_27
+significado de subcategoria,definicion_subcategoria,definicion_subcategoria_27
+"oiga, significado de subcategoría",definicion_subcategoria,definicion_subcategoria_27
+siignificado de subcategoria,definicion_subcategoria,definicion_subcategoria_27
+¿qué nivel es la subcategoría?,definicion_subcategoria,definicion_subcategoria_28
+que nivel es la subcategoria,definicion_subcategoria,definicion_subcategoria_28
+"una pregunta, ¿qué nivel es la subcategoría?",definicion_subcategoria,definicion_subcategoria_28
+¿que nivell es la subcategoria?,definicion_subcategoria,definicion_subcategoria_28
+¿la subcategoría es obligatoria?,definicion_subcategoria,definicion_subcategoria_29
+la subcategoria es obligatoria,definicion_subcategoria,definicion_subcategoria_29
+"oiga, ¿la subcategoría es obligatoria?",definicion_subcategoria,definicion_subcategoria_29
+¿la subcategoria es obliagtoria?,definicion_subcategoria,definicion_subcategoria_29
+¿qué necesito saber del producto para clasificarlo?,campos_referencia,campos_referencia_00
+que necesito saber del producto para clasificarlo,campos_referencia,campos_referencia_00
+"una pregunta, ¿qué necesito saber del producto para clasificarlo?",campos_referencia,campos_referencia_00
+¿que necesito saber del producto paraa clasificarlo?,campos_referencia,campos_referencia_00
+¿qué datos del producto te tengo que dar?,campos_referencia,campos_referencia_01
+que datos del producto te tengo que dar,campos_referencia,campos_referencia_01
+"disculpa, ¿qué datos del producto te tengo que dar?",campos_referencia,campos_referencia_01
+¿que datos del producto te tngo que dar?,campos_referencia,campos_referencia_01
+¿importa la marca para la categoría?,campos_referencia,campos_referencia_02
+importa la marca para la categoria,campos_referencia,campos_referencia_02
+"oiga, ¿importa la marca para la categoría?",campos_referencia,campos_referencia_02
+¿importa la marca paar la categoria?,campos_referencia,campos_referencia_02
+¿qué información mínima se requiere?,campos_referencia,campos_referencia_03
+que informacion minima se requiere,campos_referencia,campos_referencia_03
+por favor ¿qué información mínima se requiere?,campos_referencia,campos_referencia_03
+¿que informacion minima se equiere?,campos_referencia,campos_referencia_03
+¿el sabor cuenta para clasificar?,campos_referencia,campos_referencia_04
+el sabor cuenta para clasificar,campos_referencia,campos_referencia_04
+"una pregunta, ¿el sabor cuenta para clasificar?",campos_referencia,campos_referencia_04
+¿el sabor cuenta para lcasificar?,campos_referencia,campos_referencia_04
+¿qué atributos se revisan?,campos_referencia,campos_referencia_05
+que atributos se revisan,campos_referencia,campos_referencia_05
+"oiga, ¿qué atributos se revisan?",campos_referencia,campos_referencia_05
+¿que atributo se revisan?,campos_referencia,campos_referencia_05
+¿qué datos van en la solicitud de alta?,campos_referencia,campos_referencia_06
+que datos van en la solicitud de alta,campos_referencia,campos_referencia_06
+por favor ¿qué datos van en la solicitud de alta?,campos_referencia,campos_referencia_06
+¿que datos van en la solicituud de alta?,campos_referencia,campos_referencia_06
+¿necesito la descripción del producto?,campos_referencia,campos_referencia_07
+necesito la descripcion del producto,campos_referencia,campos_referencia_07
+por favor ¿necesito la descripción del producto?,campos_referencia,campos_referencia_07
+¿necesito la descripcion del prducto?,campos_referencia,campos_referencia_07
+¿qué información uso para elegir la subcategoría?,campos_referencia,campos_referencia_08
+que informacion uso para elegir la subcategoria,campos_referencia,campos_referencia_08
+por favor ¿qué información uso para elegir la subcategoría?,campos_referencia,campos_referencia_08
+¿qu informacion uso para elegir la subcategoria?,campos_referencia,campos_referencia_08
+¿el tipo de material influye?,campos_referencia,campos_referencia_09
+el tipo de material influye,campos_referencia,campos_referencia_09
+por favor ¿el tipo de material influye?,campos_referencia,campos_referencia_09
+¿el tipo de material nifluye?,campos_referencia,campos_referencia_09
+¿cuáles son los datos de referencia?,campos_referencia,campos_referencia_10
+cuales son los datos de referencia,campos_referencia,campos_referencia_10
+oye ¿cuáles son los datos de referencia?,campos_referencia,campos_referencia_10
+¿cuales son los datoos de referencia?,campos_referencia,campos_referencia_10
+¿qué debo tener listo antes de pedir la clasificación?,campos_referencia,campos_referencia_11
+que debo tener listo antes de pedir la clasificacion,campos_referencia,campos_referencia_11
+"oiga, ¿qué debo tener listo antes de pedir la clasificación?",campos_referencia,campos_referencia_11
+¿que debo tener lsito antes de pedir la clasificacion?,campos_referencia,campos_referencia_11
+¿la presentación es necesaria?,campos_referencia,campos_referencia_12
+la presentacion es necesaria,campos_referencia,campos_referencia_12
+"disculpa, ¿la presentación es necesaria?",campos_referencia,campos_referencia_12
+¿la presentacion es nnecesaria?,campos_referencia,campos_referencia_12
+¿qué se toma en cuenta para clasificar?,campos_referencia,campos_referencia_13
+que se toma en cuenta para clasificar,campos_referencia,campos_referencia_13
+por favor ¿qué se toma en cuenta para clasificar?,campos_referencia,campos_referencia_13
+¿que se otma en cuenta para clasificar?,campos_referencia,campos_referencia_13
+¿hay campos obligatorios?,campos_referencia,campos_referencia_14
+hay campos obligatorios,campos_referencia,campos_referencia_14
+oye ¿hay campos obligatorios?,campos_referencia,campos_referencia_14
+¿hay caampos obligatorios?,campos_referencia,campos_referencia_14
+¿qué datos se capturan en la taxonomía?,campos_referencia,campos_referencia_15
+que datos se capturan en la taxonomia,campos_referencia,campos_referencia_15
+por favor ¿qué datos se capturan en la taxonomía?,campos_referencia,campos_referencia_15
+¿que datso se capturan en la taxonomia?,campos_referencia,campos_referencia_15
+¿qué datos necesito para clasificar?,campos_referencia,campos_referencia_16
+que datos necesito para clasificar,campos_referencia,campos_referencia_16
+"oiga, ¿qué datos necesito para clasificar?",campos_referencia,campos_referencia_16
+¿que datos necesit para clasificar?,campos_referencia,campos_referencia_16
+¿qué información debo dar para clasificar un producto?,campos_referencia,campos_referencia_17
+que informacion debo dar para clasificar un producto,campos_referencia,campos_referencia_17
+"oiga, ¿qué información debo dar para clasificar un producto?",campos_referencia,campos_referencia_17
+¿que informacion deo dar para clasificar un producto?,campos_referencia,campos_referencia_17
+¿qué campos se usan para clasificar?,campos_referencia,campos_referencia_18
+que campos se usan para clasificar,campos_referencia,campos_referencia_18
+"disculpa, ¿qué campos se usan para clasificar?",campos_referencia,campos_referencia_18
+¿que cammpos se usan para clasificar?,campos_referencia,campos_referencia_18
+¿la marca sirve para clasificar?,campos_referencia,campos_referencia_19
+la marca sirve para clasificar,campos_referencia,campos_referencia_19
+"oiga, ¿la marca sirve para clasificar?",campos_referencia,campos_referencia_19
+¿la marca sirve para clsaificar?,campos_referencia,campos_referencia_19
+¿qué atributos debo llenar?,campos_referencia,campos_referencia_20
+que atributos debo llenar,campos_referencia,campos_referencia_20
+"una pregunta, ¿qué atributos debo llenar?",campos_referencia,campos_referencia_20
+¿que atributos deb ollenar?,campos_referencia,campos_referencia_20
+¿necesito el sabor para clasificar?,campos_referencia,campos_referencia_21
+necesito el sabor para clasificar,campos_referencia,campos_referencia_21
+"oiga, ¿necesito el sabor para clasificar?",campos_referencia,campos_referencia_21
+¿necesito el sabo rpara clasificar?,campos_referencia,campos_referencia_21
+¿qué campos son obligatorios en la solicitud?,campos_referencia,campos_referencia_22
+que campos son obligatorios en la solicitud,campos_referencia,campos_referencia_22
+"disculpa, ¿qué campos son obligatorios en la solicitud?",campos_referencia,campos_referencia_22
+¿que campos so nobligatorios en la solicitud?,campos_referencia,campos_referencia_22
+¿la extensión de línea influye en la clasificación?,campos_referencia,campos_referencia_23
+la extension de linea influye en la clasificacion,campos_referencia,campos_referencia_23
+"disculpa, ¿la extensión de línea influye en la clasificación?",campos_referencia,campos_referencia_23
+¿la extension de linea influye en la cclasificacion?,campos_referencia,campos_referencia_23
+¿qué debo capturar en el template?,campos_referencia,campos_referencia_24
+que debo capturar en el template,campos_referencia,campos_referencia_24
+por favor ¿qué debo capturar en el template?,campos_referencia,campos_referencia_24
+¿que debo capturar en el temmplate?,campos_referencia,campos_referencia_24
+¿qué datos pide el alta de un producto terminado?,campos_referencia,campos_referencia_25
+que datos pide el alta de un producto terminado,campos_referencia,campos_referencia_25
+"oiga, ¿qué datos pide el alta de un producto terminado?",campos_referencia,campos_referencia_25
+¿que datos pide el alta de un producto temrinado?,campos_referencia,campos_referencia_25
+¿con qué información decides la categoría?,campos_referencia,campos_referencia_26
+con que informacion decides la categoria,campos_referencia,campos_referencia_26
+por favor ¿con qué información decides la categoría?,campos_referencia,campos_referencia_26
+¿con que informacion deecides la categoria?,campos_referencia,campos_referencia_26
+¿el subtipo de material es necesario?,campos_referencia,campos_referencia_27
+el subtipo de material es necesario,campos_referencia,campos_referencia_27
+oye ¿el subtipo de material es necesario?,campos_referencia,campos_referencia_27
+¿el subtipo de material es neccesario?,campos_referencia,campos_referencia_27
+¿qué columnas lleva la solicitud?,campos_referencia,campos_referencia_28
+que columnas lleva la solicitud,campos_referencia,campos_referencia_28
+por favor ¿qué columnas lleva la solicitud?,campos_referencia,campos_referencia_28
+¿que columnaas lleva la solicitud?,campos_referencia,campos_referencia_28
+¿qué requisitos tiene la clasificación?,campos_referencia,campos_referencia_29
+que requisitos tiene la clasificacion,campos_referencia,campos_referencia_29
+"una pregunta, ¿qué requisitos tiene la clasificación?",campos_referencia,campos_referencia_29
+¿que requisitos tiene la clasificaicon?,campos_referencia,campos_referencia_29
+no está la subcategoría que busco,valor_nuevo,valor_nuevo_00
+no esta la subcategoria que busco,valor_nuevo,valor_nuevo_00
+oye no está la subcategoría que busco,valor_nuevo,valor_nuevo_00
+no est la subcategoria que busco,valor_nuevo,valor_nuevo_00
+¿cómo agrego una categoría que no existe?,valor_nuevo,valor_nuevo_01
+como agrego una categoria que no existe,valor_nuevo,valor_nuevo_01
+por favor ¿cómo agrego una categoría que no existe?,valor_nuevo,valor_nuevo_01
+¿como agrego una actegoria que no existe?,valor_nuevo,valor_nuevo_01
+necesito un valor que no hay en el catálogo,valor_nuevo,valor_nuevo_02
+necesito un valor que no hay en el catalogo,valor_nuevo,valor_nuevo_02
+por favor necesito un valor que no hay en el catálogo,valor_nuevo,valor_nuevo_02
+necesito un valo que no hay en el catalogo,valor_nuevo,valor_nuevo_02
+solicitar alta de nuevo valor de subcategoría,valor_nuevo,valor_nuevo_03
+solicitar alta de nuevo valor de subcategoria,valor_nuevo,valor_nuevo_03
+"disculpa, solicitar alta de nuevo valor de subcategoría",valor_nuevo,valor_nuevo_03
+solicitar alta de nuevo valor de ssubcategoria,valor_nuevo,valor_nuevo_03
+mi categoría no aparece,valor_nuevo,valor_nuevo_04
+mi categoria no aparece,valor_nuevo,valor_nuevo_04
+"oiga, mi categoría no aparece",valor_nuevo,valor_nuevo_04
+mi categoria no apaarece,valor_nuevo,valor_nuevo_04
+¿qué proceso sigo para un valor nuevo?,valor_nuevo,valor_nuevo_05
+que proceso sigo para un valor nuevo,valor_nuevo,valor_nuevo_05
+oye ¿qué proceso sigo para un valor nuevo?,valor_nuevo,valor_nuevo_05
+¿que proceeso sigo para un valor nuevo?,valor_nuevo,valor_nuevo_05
+el catálogo no tiene la opción correcta,valor_nuevo,valor_nuevo_06
+el catalogo no tiene la opcion correcta,valor_nuevo,valor_nuevo_06
+"disculpa, el catálogo no tiene la opción correcta",valor_nuevo,valor_nuevo_06
+el catalogo no tiene la opcion corrceta,valor_nuevo,valor_nuevo_06
+¿se puede inventar una subcategoría?,valor_nuevo,valor_nuevo_07
+se puede inventar una subcategoria,valor_nuevo,valor_nuevo_07
+oye ¿se puede inventar una subcategoría?,valor_nuevo,valor_nuevo_07
+¿se puede inventar una subcategorai?,valor_nuevo,valor_nuevo_07
+quiero proponer una subcategoría diferente,valor_nuevo,valor_nuevo_08
+quiero proponer una subcategoria diferente,valor_nuevo,valor_nuevo_08
+"disculpa, quiero proponer una subcategoría diferente",valor_nuevo,valor_nuevo_08
+quiero proponer una subcategoria dierente,valor_nuevo,valor_nuevo_08
+no hay valor para este producto,valor_nuevo,valor_nuevo_09
+"una pregunta, no hay valor para este producto",valor_nuevo,valor_nuevo_09
+no hay valor ppara este producto,valor_nuevo,valor_nuevo_09
+¿cómo pido que agreguen una categoría?,valor_nuevo,valor_nuevo_10
+como pido que agreguen una categoria,valor_nuevo,valor_nuevo_10
+"disculpa, ¿cómo pido que agreguen una categoría?",valor_nuevo,valor_nuevo_10
+¿como pido que agregue nuna categoria?,valor_nuevo,valor_nuevo_10
+la lista no incluye mi tipo de producto,valor_nuevo,valor_nuevo_11
+"oiga, la lista no incluye mi tipo de producto",valor_nuevo,valor_nuevo_11
+la lista no incluye mi tipo de prdoucto,valor_nuevo,valor_nuevo_11
+nuevo valor de catálogo,valor_nuevo,valor_nuevo_12
+nuevo valor de catalogo,valor_nuevo,valor_nuevo_12
+por favor nuevo valor de catálogo,valor_nuevo,valor_nuevo_12
+nuevo valor de cataogo,valor_nuevo,valor_nuevo_12
+¿dónde solicito un valor faltante?,valor_nuevo,valor_nuevo_13
+donde solicito un valor faltante,valor_nuevo,valor_nuevo_13
+"una pregunta, ¿dónde solicito un valor faltante?",valor_nuevo,valor_nuevo_13
+¿donde solicito unn valor faltante?,valor_nuevo,valor_nuevo_13
+no encuentro opción para mi producto,valor_nuevo,valor_nuevo_14
+no encuentro opcion para mi producto,valor_nuevo,valor_nuevo_14
+oye no encuentro opción para mi producto,valor_nuevo,valor_nuevo_14
+no encuentro opccion para mi producto,valor_nuevo,valor_nuevo_14
+¿cómo se da de alta una nueva subcategoría?,valor_nuevo,valor_nuevo_15
+como se da de alta una nueva subcategoria,valor_nuevo,valor_nuevo_15
+"disculpa, ¿cómo se da de alta una nueva subcategoría?",valor_nuevo,valor_nuevo_15
+¿como se da de allta una nueva subcategoria?,valor_nuevo,valor_nuevo_15
+la subcategoría que necesito no existe,valor_nuevo,valor_nuevo_16
+la subcategoria que necesito no existe,valor_nuevo,valor_nuevo_16
+por favor la subcategoría que necesito no existe,valor_nuevo,valor_nuevo_16
+la subcategoria que necseito no existe,valor_nuevo,valor_nuevo_16
+no encuentro la categoría en el catálogo,valor_nuevo,valor_nuevo_17
+no encuentro la categoria en el catalogo,valor_nuevo,valor_nuevo_17
+oye no encuentro la categoría en el catálogo,valor_nuevo,valor_nuevo_17
+no encuentro la categoria en el actalogo,valor_nuevo,valor_nuevo_17
+¿cómo pido una subcategoría nueva?,valor_nuevo,valor_nuevo_18
+como pido una subcategoria nueva,valor_nuevo,valor_nuevo_18
+"oiga, ¿cómo pido una subcategoría nueva?",valor_nuevo,valor_nuevo_18
+¿como pido una subcategori nueva?,valor_nuevo,valor_nuevo_18
+quiero dar de alta una categoría nueva,valor_nuevo,valor_nuevo_19
+quiero dar de alta una categoria nueva,valor_nuevo,valor_nuevo_19
+oye quiero dar de alta una categoría nueva,valor_nuevo,valor_nuevo_19
+quiero dar de alta una cateegoria nueva,valor_nuevo,valor_nuevo_19
+¿qué hago si no aparece el valor?,valor_nuevo,valor_nuevo_20
+que hago si no aparece el valor,valor_nuevo,valor_nuevo_20
+por favor ¿qué hago si no aparece el valor?,valor_nuevo,valor_nuevo_20
+¿que hago si no aparce el valor?,valor_nuevo,valor_nuevo_20
+el valor no está en la lista,valor_nuevo,valor_nuevo_21
+el valor no esta en la lista,valor_nuevo,valor_nuevo_21
+oye el valor no está en la lista,valor_nuevo,valor_nuevo_21
+el valor no eesta en la lista,valor_nuevo,valor_nuevo_21
+necesito proponer un valor nuevo,valor_nuevo,valor_nuevo_22
+"una pregunta, necesito proponer un valor nuevo",valor_nuevo,valor_nuevo_22
+necesitoo proponer un valor nuevo,valor_nuevo,valor_nuevo_22
+¿puedo crear una subcategoría?,valor_nuevo,valor_nuevo_23
+puedo crear una subcategoria,valor_nuevo,valor_nuevo_23
+"una pregunta, ¿puedo crear una subcategoría?",valor_nuevo,valor_nuevo_23
+¿puedo crear unna subcategoria?,valor_nuevo,valor_nuevo_23
+falta una opción en el catálogo,valor_nuevo,valor_nuevo_24
+falta una opcion en el catalogo,valor_nuevo,valor_nuevo_24
+"una pregunta, falta una opción en el catálogo",valor_nuevo,valor_nuevo_24
+falta una opcion een el catalogo,valor_nuevo,valor_nuevo_24
+¿quién autoriza un valor nuevo de categoría?,valor_nuevo,valor_nuevo_25
+quien autoriza un valor nuevo de categoria,valor_nuevo,valor_nuevo_25
+oye ¿quién autoriza un valor nuevo de categoría?,valor_nuevo,valor_nuevo_25
+¿quien autoriza un valor nuevo de cateoria?,valor_nuevo,valor_nuevo_25
+no existe la subcategoría para mi producto,valor_nuevo,valor_nuevo_26
+no existe la subcategoria para mi producto,valor_nuevo,valor_nuevo_26
+"oiga, no existe la subcategoría para mi producto",valor_nuevo,valor_nuevo_26
+no exiiste la subcategoria para mi producto,valor_nuevo,valor_nuevo_26
+¿cómo se solicita un nuevo valor de catálogo?,valor_nuevo,valor_nuevo_27
+como se solicita un nuevo valor de catalogo,valor_nuevo,valor_nuevo_27
+por favor ¿cómo se solicita un nuevo valor de catálogo?,valor_nuevo,valor_nuevo_27
+¿como s esolicita un nuevo valor de catalogo?,valor_nuevo,valor_nuevo_27
+mi producto no encaja en ninguna subcategoría actual,valor_nuevo,valor_nuevo_28
+mi producto no encaja en ninguna subcategoria actual,valor_nuevo,valor_nuevo_28
+oye mi producto no encaja en ninguna subcategoría actual,valor_nuevo,valor_nuevo_28
+mi roducto no encaja en ninguna subcategoria actual,valor_nuevo,valor_nuevo_28
+registrar un valor que no está dado de alta,valor_nuevo,valor_nuevo_29
+registrar un valor que no esta dado de alta,valor_nuevo,valor_nuevo_29
+por favor registrar un valor que no está dado de alta,valor_nuevo,valor_nuevo_29
+reigstrar un valor que no esta dado de alta,valor_nuevo,valor_nuevo_29
+¿qué hago con un paquete de varios productos?,producto_mixto,producto_mixto_00
+que hago con un paquete de varios productos,producto_mixto,producto_mixto_00
+por favor ¿qué hago con un paquete de varios productos?,producto_mixto,producto_mixto_00
+¿que hago con un paqute de varios productos?,producto_mixto,producto_mixto_00
+tengo un kit promocional,producto_mixto,producto_mixto_01
+"disculpa, tengo un kit promocional",producto_mixto,producto_mixto_01
+teng oun kit promocional,producto_mixto,producto_mixto_01
+pack con galletas y refresco,producto_mixto,producto_mixto_02
+por favor pack con galletas y refresco,producto_mixto,producto_mixto_02
+pack con galletas  yrefresco,producto_mixto,producto_mixto_02
+¿cómo se clasifica un surtido?,producto_mixto,producto_mixto_03
+como se clasifica un surtido,producto_mixto,producto_mixto_03
+"una pregunta, ¿cómo se clasifica un surtido?",producto_mixto,producto_mixto_03
+¿como se clasifca un surtido?,producto_mixto,producto_mixto_03
+combo de cerveza y botana,producto_mixto,producto_mixto_04
+"oiga, combo de cerveza y botana",producto_mixto,producto_mixto_04
+comb de cerveza y botana,producto_mixto,producto_mixto_04
+¿qué categoría tiene un paquete mixto?,producto_mixto,producto_mixto_05
+que categoria tiene un paquete mixto,producto_mixto,producto_mixto_05
+"una pregunta, ¿qué categoría tiene un paquete mixto?",producto_mixto,producto_mixto_05
+¿que ctaegoria tiene un paquete mixto?,producto_mixto,producto_mixto_05
+multipack con productos distintos,producto_mixto,producto_mixto_06
+oye multipack con productos distintos,producto_mixto,producto_mixto_06
+multipack cno productos distintos,producto_mixto,producto_mixto_06
+caja de regalo con varios dulces,producto_mixto,producto_mixto_07
+"disculpa, caja de regalo con varios dulces",producto_mixto,producto_mixto_07
+caja de regalo cno varios dulces,producto_mixto,producto_mixto_07
+¿un combo lleva categoría mixta?,producto_mixto,producto_mixto_08
+un combo lleva categoria mixta,producto_mixto,producto_mixto_08
+por favor ¿un combo lleva categoría mixta?,producto_mixto,producto_mixto_08
+¿un cmobo lleva categoria mixta?,producto_mixto,producto_mixto_08
+paquete con agua y jugo,producto_mixto,producto_mixto_09
+por favor paquete con agua y jugo,producto_mixto,producto_mixto_09
+paqutee con agua y jugo,producto_mixto,producto_mixto_09
+promoción dos en uno de productos diferentes,producto_mixto,producto_mixto_10
+promocion dos en uno de productos diferentes,producto_mixto,producto_mixto_10
+"una pregunta, promoción dos en uno de productos diferentes",producto_mixto,producto_mixto_10
+promocio ndos en uno de productos diferentes,producto_mixto,producto_mixto_10
+bundle de bebidas y snacks,producto_mixto,producto_mixto_11
+oye bundle de bebidas y snacks,producto_mixto,producto_mixto_11
+bundle de bebiads y snacks,producto_mixto,producto_mixto_11
+¿qué pasa con un surtido de varias subcategorías?,producto_mixto,producto_mixto_12
+que pasa con un surtido de varias subcategorias,producto_mixto,producto_mixto_12
+"disculpa, ¿qué pasa con un surtido de varias subcategorías?",producto_mixto,producto_mixto_12
+¿que pasa con un surtido de varas subcategorias?,producto_mixto,producto_mixto_12
+producto compuesto por varios artículos,producto_mixto,producto_mixto_13
+producto compuesto por varios articulos,producto_mixto,producto_mixto_13
+"oiga, producto compuesto por varios artículos",producto_mixto,producto_mixto_13
+producto compuesto por vaios articulos,producto_mixto,producto_mixto_13
+kit con diferentes categorías,producto_mixto,producto_mixto_14
+kit con diferentes categorias,producto_mixto,producto_mixto_14
+"disculpa, kit con diferentes categorías",producto_mixto,producto_mixto_14
+kit con diferentes ategorias,producto_mixto,producto_mixto_14
+¿cómo registro un pack variado?,producto_mixto,producto_mixto_15
+como registro un pack variado,producto_mixto,producto_mixto_15
+"disculpa, ¿cómo registro un pack variado?",producto_mixto,producto_mixto_15
+¿como registro nu pack variado?,producto_mixto,producto_mixto_15
+¿cómo clasifico un combo mixto?,producto_mixto,producto_mixto_16
+como clasifico un combo mixto,producto_mixto,producto_mixto_16
+"disculpa, ¿cómo clasifico un combo mixto?",producto_mixto,producto_mixto_16
+¿como clasifico un combo mixo?,producto_mixto,producto_mixto_16
+tengo un paquete con refresco y botana,producto_mixto,producto_mixto_17
+"disculpa, tengo un paquete con refresco y botana",producto_mixto,producto_mixto_17
+tengo u npaquete con refresco y botana,producto_mixto,producto_mixto_17
+¿qué categoría lleva un surtido?,producto_mixto,producto_mixto_18
+que categoria lleva un surtido,producto_mixto,producto_mixto_18
+"oiga, ¿qué categoría lleva un surtido?",producto_mixto,producto_mixto_18
+¿que categoria lleva un surrtido?,producto_mixto,producto_mixto_18
+es un pack con varios productos distintos,producto_mixto,producto_mixto_19
+"oiga, es un pack con varios productos distintos",producto_mixto,producto_mixto_19
+es un pack con varios productos distinntos,producto_mixto,producto_mixto_19
+kit con chocolate y gomitas,producto_mixto,producto_mixto_20
+"disculpa, kit con chocolate y gomitas",producto_mixto,producto_mixto_20
+kit con chocolate y gomiitas,producto_mixto,producto_mixto_20
+¿cómo se clasifica un multiempaque de varios sabores?,producto_mixto,producto_mixto_21
+como se clasifica un multiempaque de varios sabores,producto_mixto,producto_mixto_21
+"una pregunta, ¿cómo se clasifica un multiempaque de varios sabores?",producto_mixto,producto_mixto_21
+¿como se clasifica u multiempaque de varios sabores?,producto_mixto,producto_mixto_21
+producto mixto,producto_mixto,producto_mixto_22
+"una pregunta, producto mixto",producto_mixto,producto_mixto_22
+producto ixto,producto_mixto,producto_mixto_22
+combo de bebida con snack,producto_mixto,producto_mixto_23
+"disculpa, combo de bebida con snack",producto_mixto,producto_mixto_23
+combo de bebida con snakc,producto_mixto,producto_mixto_23
+paquete surtido de dulces,producto_mixto,producto_mixto_24
+"disculpa, paquete surtido de dulces",producto_mixto,producto_mixto_24
+paquete surtdo de dulces,producto_mixto,producto_mixto_24
+¿qué pasa si el combo tiene productos de distinta categoría?,producto_mixto,producto_mixto_25
+que pasa si el combo tiene productos de distinta categoria,producto_mixto,producto_mixto_25
+"disculpa, ¿qué pasa si el combo tiene productos de distinta categoría?",producto_mixto,producto_mixto_25
+¿que pasa si el combo tiene roductos de distinta categoria?,producto_mixto,producto_mixto_25
+caja variada con diferentes productos,producto_mixto,producto_mixto_26
+"disculpa, caja variada con diferentes productos",producto_mixto,producto_mixto_26
+caja variiada con diferentes productos,producto_mixto,producto_mixto_26
+¿cómo registro un bundle?,producto_mixto,producto_mixto_27
+como registro un bundle,producto_mixto,producto_mixto_27
+"una pregunta, ¿cómo registro un bundle?",producto_mixto,producto_mixto_27
+¿como registroo un bundle?,producto_mixto,producto_mixto_27
+promoción que incluye dos productos diferentes,producto_mixto,producto_mixto_28
+promocion que incluye dos productos diferentes,producto_mixto,producto_mixto_28
+"oiga, promoción que incluye dos productos diferentes",producto_mixto,producto_mixto_28
+promocion que incluy edos productos diferentes,producto_mixto,producto_mixto_28
+canasta con artículos de varias categorías,producto_mixto,producto_mixto_29
+canasta con articulos de varias categorias,producto_mixto,producto_mixto_29
+oye canasta con artículos de varias categorías,producto_mixto,producto_mixto_29
+canasta con articulos de varias categoras,producto_mixto,producto_mixto_29
+¿cómo te pregunto para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_00
+como te pregunto para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_00
+oye ¿cómo te pregunto para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_00
+¿como te prgeunto para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_00
+dame un ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_01
+"disculpa, dame un ejemplo",ejemplo_clasificacion,ejemplo_clasificacion_01
+dame un ejmeplo,ejemplo_clasificacion,ejemplo_clasificacion_01
+¿qué escribo para que clasifiques?,ejemplo_clasificacion,ejemplo_clasificacion_02
+que escribo para que clasifiques,ejemplo_clasificacion,ejemplo_clasificacion_02
+por favor ¿qué escribo para que clasifiques?,ejemplo_clasificacion,ejemplo_clasificacion_02
+¿que escribo para que clasifiiques?,ejemplo_clasificacion,ejemplo_clasificacion_02
+muéstrame cómo se hace,ejemplo_clasificacion,ejemplo_clasificacion_03
+muestrame como se hace,ejemplo_clasificacion,ejemplo_clasificacion_03
+"disculpa, muéstrame cómo se hace",ejemplo_clasificacion,ejemplo_clasificacion_03
+muestrame como se ace,ejemplo_clasificacion,ejemplo_clasificacion_03
+¿me das un ejemplo de consulta?,ejemplo_clasificacion,ejemplo_clasificacion_04
+me das un ejemplo de consulta,ejemplo_clasificacion,ejemplo_clasificacion_04
+oye ¿me das un ejemplo de consulta?,ejemplo_clasificacion,ejemplo_clasificacion_04
+¿me das un ejeplo de consulta?,ejemplo_clasificacion,ejemplo_clasificacion_04
+quiero ver un ejemplo de cómo clasificar,ejemplo_clasificacion,ejemplo_clasificacion_05
+quiero ver un ejemplo de como clasificar,ejemplo_clasificacion,ejemplo_clasificacion_05
+"disculpa, quiero ver un ejemplo de cómo clasificar",ejemplo_clasificacion,ejemplo_clasificacion_05
+quiero ver un ejempllo de como clasificar,ejemplo_clasificacion,ejemplo_clasificacion_05
+¿cómo funciona la clasificación?,ejemplo_clasificacion,ejemplo_clasificacion_06
+como funciona la clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_06
+"oiga, ¿cómo funciona la clasificación?",ejemplo_clasificacion,ejemplo_clasificacion_06
+¿como funciona lla clasificacion?,ejemplo_clasificacion,ejemplo_clasificacion_06
+enséñame con un caso,ejemplo_clasificacion,ejemplo_clasificacion_07
+ensename con un caso,ejemplo_clasificacion,ejemplo_clasificacion_07
+"oiga, enséñame con un caso",ejemplo_clasificacion,ejemplo_clasificacion_07
+ensename coon un caso,ejemplo_clasificacion,ejemplo_clasificacion_07
+¿cómo armo la pregunta?,ejemplo_clasificacion,ejemplo_clasificacion_08
+como armo la pregunta,ejemplo_clasificacion,ejemplo_clasificacion_08
+"disculpa, ¿cómo armo la pregunta?",ejemplo_clasificacion,ejemplo_clasificacion_08
+¿como armo la prregunta?,ejemplo_clasificacion,ejemplo_clasificacion_08
+"ejemplo, por favor",ejemplo_clasificacion,ejemplo_clasificacion_09
+"disculpa, ejemplo, por favor",ejemplo_clasificacion,ejemplo_clasificacion_09
+"ejempllo, por favor",ejemplo_clasificacion,ejemplo_clasificacion_09
+¿cuál sería un buen ejemplo?,ejemplo_clasificacion,ejemplo_clasificacion_10
+cual seria un buen ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_10
+"una pregunta, ¿cuál sería un buen ejemplo?",ejemplo_clasificacion,ejemplo_clasificacion_10
+¿cual seri un buen ejemplo?,ejemplo_clasificacion,ejemplo_clasificacion_10
+¿cómo se pide una orientación?,ejemplo_clasificacion,ejemplo_clasificacion_11
+como se pide una orientacion,ejemplo_clasificacion,ejemplo_clasificacion_11
+por favor ¿cómo se pide una orientación?,ejemplo_clasificacion,ejemplo_clasificacion_11
+¿como se pide ua orientacion?,ejemplo_clasificacion,ejemplo_clasificacion_11
+explícame el procedimiento para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_12
+explicame el procedimiento para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_12
+"oiga, explícame el procedimiento para clasificar",ejemplo_clasificacion,ejemplo_clasificacion_12
+explicame el pocedimiento para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_12
+dame una muestra de cómo clasificar,ejemplo_clasificacion,ejemplo_clasificacion_13
+dame una muestra de como clasificar,ejemplo_clasificacion,ejemplo_clasificacion_13
+por favor dame una muestra de cómo clasificar,ejemplo_clasificacion,ejemplo_clasificacion_13
+dame una muestra de como clasiificar,ejemplo_clasificacion,ejemplo_clasificacion_13
+¿cómo hago para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_14
+como hago para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_14
+"una pregunta, ¿cómo hago para clasificar?",ejemplo_clasificacion,ejemplo_clasificacion_14
+¿como hago para clasifiacr?,ejemplo_clasificacion,ejemplo_clasificacion_14
+¿qué pasos sigo para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_15
+que pasos sigo para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_15
+"oiga, ¿qué pasos sigo para clasificar?",ejemplo_clasificacion,ejemplo_clasificacion_15
+¿que pasos sio para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_15
+dame un ejemplo de cómo clasificar un producto,ejemplo_clasificacion,ejemplo_clasificacion_16
+dame un ejemplo de como clasificar un producto,ejemplo_clasificacion,ejemplo_clasificacion_16
+por favor dame un ejemplo de cómo clasificar un producto,ejemplo_clasificacion,ejemplo_clasificacion_16
+dame un ejemplo de como lasificar un producto,ejemplo_clasificacion,ejemplo_clasificacion_16
+¿cómo clasifico un producto?,ejemplo_clasificacion,ejemplo_clasificacion_17
+como clasifico un producto,ejemplo_clasificacion,ejemplo_clasificacion_17
+"una pregunta, ¿cómo clasifico un producto?",ejemplo_clasificacion,ejemplo_clasificacion_17
+¿como claasifico un producto?,ejemplo_clasificacion,ejemplo_clasificacion_17
+¿cómo se clasifica un producto?,ejemplo_clasificacion,ejemplo_clasificacion_18
+como se clasifica un producto,ejemplo_clasificacion,ejemplo_clasificacion_18
+oye ¿cómo se clasifica un producto?,ejemplo_clasificacion,ejemplo_clasificacion_18
+¿como se clasifica un producot?,ejemplo_clasificacion,ejemplo_clasificacion_18
+muéstrame un ejemplo de clasificación,ejemplo_clasificacion,ejemplo_clasificacion_19
+muestrame un ejemplo de clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_19
+por favor muéstrame un ejemplo de clasificación,ejemplo_clasificacion,ejemplo_clasificacion_19
+muestrame n ejemplo de clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_19
+¿cómo debo escribir la consulta para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_20
+como debo escribir la consulta para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_20
+oye ¿cómo debo escribir la consulta para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_20
+¿como debo escribir la consulta para clasifiicar?,ejemplo_clasificacion,ejemplo_clasificacion_20
+quiero aprender a clasificar,ejemplo_clasificacion,ejemplo_clasificacion_21
+por favor quiero aprender a clasificar,ejemplo_clasificacion,ejemplo_clasificacion_21
+quiero aprender a clasifiicar,ejemplo_clasificacion,ejemplo_clasificacion_21
+ejemplo de clasificación,ejemplo_clasificacion,ejemplo_clasificacion_22
+ejemplo de clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_22
+oye ejemplo de clasificación,ejemplo_clasificacion,ejemplo_clasificacion_22
+eejmplo de clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_22
+¿me enseñas a clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_23
+me ensenas a clasificar,ejemplo_clasificacion,ejemplo_clasificacion_23
+"una pregunta, ¿me enseñas a clasificar?",ejemplo_clasificacion,ejemplo_clasificacion_23
+¿me ensenas a clasifiicar?,ejemplo_clasificacion,ejemplo_clasificacion_23
+¿cuál es la forma correcta de pedir una clasificación?,ejemplo_clasificacion,ejemplo_clasificacion_24
+cual es la forma correcta de pedir una clasificacion,ejemplo_clasificacion,ejemplo_clasificacion_24
+"disculpa, ¿cuál es la forma correcta de pedir una clasificación?",ejemplo_clasificacion,ejemplo_clasificacion_24
+¿cual es la forma correcta d pedir una clasificacion?,ejemplo_clasificacion,ejemplo_clasificacion_24
+dame un caso de ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_25
+oye dame un caso de ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_25
+dame un casoo de ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_25
+¿cómo te pido que clasifique algo?,ejemplo_clasificacion,ejemplo_clasificacion_26
+como te pido que clasifique algo,ejemplo_clasificacion,ejemplo_clasificacion_26
+oye ¿cómo te pido que clasifique algo?,ejemplo_clasificacion,ejemplo_clasificacion_26
+¿comoo te pido que clasifique algo?,ejemplo_clasificacion,ejemplo_clasificacion_26
+explícame con un ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_27
+explicame con un ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_27
+"disculpa, explícame con un ejemplo",ejemplo_clasificacion,ejemplo_clasificacion_27
+expilcame con un ejemplo,ejemplo_clasificacion,ejemplo_clasificacion_27
+¿qué formato uso para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_28
+que formato uso para clasificar,ejemplo_clasificacion,ejemplo_clasificacion_28
+oye ¿qué formato uso para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_28
+¿que fomato uso para clasificar?,ejemplo_clasificacion,ejemplo_clasificacion_28
+pon un ejemplo práctico,ejemplo_clasificacion,ejemplo_clasificacion_29
+pon un ejemplo practico,ejemplo_clasificacion,ejemplo_clasificacion_29
+"oiga, pon un ejemplo práctico",ejemplo_clasificacion,ejemplo_clasificacion_29
+pon un ejempo practico,ejemplo_clasificacion,ejemplo_clasificacion_29
+clasifica una cerveza clara,orientar_clasificacion,orientar_clasificacion_00
+por favor clasifica una cerveza clara,orientar_clasificacion,orientar_clasificacion_00
+clasfiica una cerveza clara,orientar_clasificacion,orientar_clasificacion_00
+¿dónde va una bebida deportiva?,orientar_clasificacion,orientar_clasificacion_01
+donde va una bebida deportiva,orientar_clasificacion,orientar_clasificacion_01
+"disculpa, ¿dónde va una bebida deportiva?",orientar_clasificacion,orientar_clasificacion_01
+¿donde va una bebida depotriva?,orientar_clasificacion,orientar_clasificacion_01
+clasifica vodka,orientar_clasificacion,orientar_clasificacion_02
+"oiga, clasifica vodka",orientar_clasificacion,orientar_clasificacion_02
+clasfiica vodka,orientar_clasificacion,orientar_clasificacion_02
+¿qué categoría tiene el agua con gas?,orientar_clasificacion,orientar_clasificacion_03
+que categoria tiene el agua con gas,orientar_clasificacion,orientar_clasificacion_03
+"disculpa, ¿qué categoría tiene el agua con gas?",orientar_clasificacion,orientar_clasificacion_03
+¿que categoria tienne el agua con gas?,orientar_clasificacion,orientar_clasificacion_03
+clasifica refresco sabor naranja,orientar_clasificacion,orientar_clasificacion_04
+"una pregunta, clasifica refresco sabor naranja",orientar_clasificacion,orientar_clasificacion_04
+clasifica refresco sabbor naranja,orientar_clasificacion,orientar_clasificacion_04
+clasifica una botana de maíz,orientar_clasificacion,orientar_clasificacion_05
+clasifica una botana de maiz,orientar_clasificacion,orientar_clasificacion_05
+"una pregunta, clasifica una botana de maíz",orientar_clasificacion,orientar_clasificacion_05
+clasifica una botana d emaiz,orientar_clasificacion,orientar_clasificacion_05
+¿qué subcategoría lleva un helado de vainilla?,orientar_clasificacion,orientar_clasificacion_06
+que subcategoria lleva un helado de vainilla,orientar_clasificacion,orientar_clasificacion_06
+oye ¿qué subcategoría lleva un helado de vainilla?,orientar_clasificacion,orientar_clasificacion_06
+¿que subctegoria lleva un helado de vainilla?,orientar_clasificacion,orientar_clasificacion_06
+clasifica un chicle de menta,orientar_clasificacion,orientar_clasificacion_07
+por favor clasifica un chicle de menta,orientar_clasificacion,orientar_clasificacion_07
+clasifica nu chicle de menta,orientar_clasificacion,orientar_clasificacion_07
+¿dónde clasifico un néctar de mango?,orientar_clasificacion,orientar_clasificacion_08
+donde clasifico un nectar de mango,orientar_clasificacion,orientar_clasificacion_08
+oye ¿dónde clasifico un néctar de mango?,orientar_clasificacion,orientar_clasificacion_08
+¿donde casifico un nectar de mango?,orientar_clasificacion,orientar_clasificacion_08
+clasifica una paleta de crema,orientar_clasificacion,orientar_clasificacion_09
+por favor clasifica una paleta de crema,orientar_clasificacion,orientar_clasificacion_09
+clasifica una paleta e crema,orientar_clasificacion,orientar_clasificacion_09
+¿qué categoría es una bebida energizante?,orientar_clasificacion,orientar_clasificacion_10
+que categoria es una bebida energizante,orientar_clasificacion,orientar_clasificacion_10
+por favor ¿qué categoría es una bebida energizante?,orientar_clasificacion,orientar_clasificacion_10
+¿quue categoria es una bebida energizante?,orientar_clasificacion,orientar_clasificacion_10
+clasifica palomitas de maíz,orientar_clasificacion,orientar_clasificacion_11
+clasifica palomitas de maiz,orientar_clasificacion,orientar_clasificacion_11
+"disculpa, clasifica palomitas de maíz",orientar_clasificacion,orientar_clasificacion_11
+clasifica palomitas de mmaiz,orientar_clasificacion,orientar_clasificacion_11
+¿qué subcategoría es un refresco de cola?,orientar_clasificacion,orientar_clasificacion_12
+que subcategoria es un refresco de cola,orientar_clasificacion,orientar_clasificacion_12
+"una pregunta, ¿qué subcategoría es un refresco de cola?",orientar_clasificacion,orientar_clasificacion_12
+¿qu subcategoria es un refresco de cola?,orientar_clasificacion,orientar_clasificacion_12
+clasifica agua saborizada,orientar_clasificacion,orientar_clasificacion_13
+"una pregunta, clasifica agua saborizada",orientar_clasificacion,orientar_clasificacion_13
+clasifica auga saborizada,orientar_clasificacion,orientar_clasificacion_13
+¿dónde va el agua mineral?,orientar_clasificacion,orientar_clasificacion_14
+donde va el agua mineral,orientar_clasificacion,orientar_clasificacion_14
+"disculpa, ¿dónde va el agua mineral?",orientar_clasificacion,orientar_clasificacion_14
+¿doned va el agua mineral?,orientar_clasificacion,orientar_clasificacion_14
+clasifica un té helado listo para tomar,orientar_clasificacion,orientar_clasificacion_15
+clasifica un te helado listo para tomar,orientar_clasificacion,orientar_clasificacion_15
+por favor clasifica un té helado listo para tomar,orientar_clasificacion,orientar_clasificacion_15
+clasifica un te helado listo para tommar,orientar_clasificacion,orientar_clasificacion_15
+clasifica una bebida energética,orientar_clasificacion,orientar_clasificacion_16
+clasifica una bebida energetica,orientar_clasificacion,orientar_clasificacion_16
+"oiga, clasifica una bebida energética",orientar_clasificacion,orientar_clasificacion_16
+clasifica una bebida eneretica,orientar_clasificacion,orientar_clasificacion_16
+clasifica agua mineral con sabor,orientar_clasificacion,orientar_clasificacion_17
+"disculpa, clasifica agua mineral con sabor",orientar_clasificacion,orientar_clasificacion_17
+clasfiica agua mineral con sabor,orientar_clasificacion,orientar_clasificacion_17
+¿qué categoría lleva un refresco de cola?,orientar_clasificacion,orientar_clasificacion_18
+que categoria lleva un refresco de cola,orientar_clasificacion,orientar_clasificacion_18
+por favor ¿qué categoría lleva un refresco de cola?,orientar_clasificacion,orientar_clasificacion_18
+¿que categoria lleva un reresco de cola?,orientar_clasificacion,orientar_clasificacion_18
+clasifica una cerveza lager,orientar_clasificacion,orientar_clasificacion_19
+"una pregunta, clasifica una cerveza lager",orientar_clasificacion,orientar_clasificacion_19
+clasiica una cerveza lager,orientar_clasificacion,orientar_clasificacion_19
+¿dónde va un jugo de naranja?,orientar_clasificacion,orientar_clasificacion_20
+donde va un jugo de naranja,orientar_clasificacion,orientar_clasificacion_20
+oye ¿dónde va un jugo de naranja?,orientar_clasificacion,orientar_clasificacion_20
+¿donde vaa un jugo de naranja?,orientar_clasificacion,orientar_clasificacion_20
+clasifica unas papas de maíz,orientar_clasificacion,orientar_clasificacion_21
+clasifica unas papas de maiz,orientar_clasificacion,orientar_clasificacion_21
+"oiga, clasifica unas papas de maíz",orientar_clasificacion,orientar_clasificacion_21
+clasifica unas papas dee maiz,orientar_clasificacion,orientar_clasificacion_21
+¿qué subcategoría corresponde a un té listo para beber?,orientar_clasificacion,orientar_clasificacion_22
+que subcategoria corresponde a un te listo para beber,orientar_clasificacion,orientar_clasificacion_22
+"disculpa, ¿qué subcategoría corresponde a un té listo para beber?",orientar_clasificacion,orientar_clasificacion_22
+¿que subcattegoria corresponde a un te listo para beber?,orientar_clasificacion,orientar_clasificacion_22
+clasifica un chocolate con leche,orientar_clasificacion,orientar_clasificacion_23
+"una pregunta, clasifica un chocolate con leche",orientar_clasificacion,orientar_clasificacion_23
+clasifica un chocolate con lleche,orientar_clasificacion,orientar_clasificacion_23
+¿en qué categoría pongo un hard seltzer?,orientar_clasificacion,orientar_clasificacion_24
+en que categoria pongo un hard seltzer,orientar_clasificacion,orientar_clasificacion_24
+"una pregunta, ¿en qué categoría pongo un hard seltzer?",orientar_clasificacion,orientar_clasificacion_24
+¿en que categoria ponog un hard seltzer?,orientar_clasificacion,orientar_clasificacion_24
+clasifica agua purificada de 1 litro,orientar_clasificacion,orientar_clasificacion_25
+"disculpa, clasifica agua purificada de 1 litro",orientar_clasificacion,orientar_clasificacion_25
+clasifica agua puificada de 1 litro,orientar_clasificacion,orientar_clasificacion_25
+¿cómo clasifico una bebida isotónica?,orientar_clasificacion,orientar_clasificacion_26
+como clasifico una bebida isotonica,orientar_clasificacion,orientar_clasificacion_26
+"oiga, ¿cómo clasifico una bebida isotónica?",orientar_clasificacion,orientar_clasificacion_26
+¿commo clasifico una bebida isotonica?,orientar_clasificacion,orientar_clasificacion_26
+clasifica una paleta de agua de limón,orientar_clasificacion,orientar_clasificacion_27
+clasifica una paleta de agua de limon,orientar_clasificacion,orientar_clasificacion_27
+"una pregunta, clasifica una paleta de agua de limón",orientar_clasificacion,orientar_clasificacion_27
+clasifica una paleta de aagua de limon,orientar_clasificacion,orientar_clasificacion_27
+¿qué categoría es un tequila?,orientar_clasificacion,orientar_clasificacion_28
+que categoria es un tequila,orientar_clasificacion,orientar_clasificacion_28
+oye ¿qué categoría es un tequila?,orientar_clasificacion,orientar_clasificacion_28
+¿que ategoria es un tequila?,orientar_clasificacion,orientar_clasificacion_28
+clasifica unas gomitas,orientar_clasificacion,orientar_clasificacion_29
+"oiga, clasifica unas gomitas",orientar_clasificacion,orientar_clasificacion_29
+calsifica unas gomitas,orientar_clasificacion,orientar_clasificacion_29
+¿qué subcategoría tiene un refresco de toronja?,orientar_clasificacion,orientar_clasificacion_30
+que subcategoria tiene un refresco de toronja,orientar_clasificacion,orientar_clasificacion_30
+"una pregunta, ¿qué subcategoría tiene un refresco de toronja?",orientar_clasificacion,orientar_clasificacion_30
+¿que subcategoria tiene un refresco de torona?,orientar_clasificacion,orientar_clasificacion_30
+clasifica una bebida con electrolitos,orientar_clasificacion,orientar_clasificacion_31
+por favor clasifica una bebida con electrolitos,orientar_clasificacion,orientar_clasificacion_31
+clasifica una bebiad con electrolitos,orientar_clasificacion,orientar_clasificacion_31
+¿quién revisa esto?,area_responsable,area_responsable_00
+quien revisa esto,area_responsable,area_responsable_00
+"disculpa, ¿quién revisa esto?",area_responsable,area_responsable_00
+¿quien evisa esto?,area_responsable,area_responsable_00
+¿a quién le toca validar?,area_responsable,area_responsable_01
+a quien le toca validar,area_responsable,area_responsable_01
+"oiga, ¿a quién le toca validar?",area_responsable,area_responsable_01
+¿a quien le toca vaildar?,area_responsable,area_responsable_01
+¿con qué área confirmo?,area_responsable,area_responsable_02
+con que area confirmo,area_responsable,area_responsable_02
+"disculpa, ¿con qué área confirmo?",area_responsable,area_responsable_02
+¿con qque area confirmo?,area_responsable,area_responsable_02
+¿quién es responsable de la categoría?,area_responsable,area_responsable_03
+quien es responsable de la categoria,area_responsable,area_responsable_03
+"una pregunta, ¿quién es responsable de la categoría?",area_responsable,area_responsable_03
+¿quien es responsaable de la categoria?,area_responsable,area_responsable_03
+¿qué área autoriza los valores?,area_responsable,area_responsable_04
+que area autoriza los valores,area_responsable,area_responsable_04
+"una pregunta, ¿qué área autoriza los valores?",area_responsable,area_responsable_04
+¿que area autoriza los valoes?,area_responsable,area_responsable_04
+¿quién valida la subcategoría?,area_responsable,area_responsable_05
+quien valida la subcategoria,area_responsable,area_responsable_05
+por favor ¿quién valida la subcategoría?,area_responsable,area_responsable_05
+¿quien valida lla subcategoria?,area_responsable,area_responsable_05
+¿con quién escalo si tengo duda?,area_responsable,area_responsable_06
+con quien escalo si tengo duda,area_responsable,area_responsable_06
+"disculpa, ¿con quién escalo si tengo duda?",area_responsable,area_responsable_06
+¿con quien esaclo si tengo duda?,area_responsable,area_responsable_06
+¿qué equipo atiende esto?,area_responsable,area_responsable_07
+que equipo atiende esto,area_responsable,area_responsable_07
+"disculpa, ¿qué equipo atiende esto?",area_responsable,area_responsable_07
+¿que equipo atiende eso?,area_responsable,area_responsable_07
+¿quién lo aprueba?,area_responsable,area_responsable_08
+quien lo aprueba,area_responsable,area_responsable_08
+"disculpa, ¿quién lo aprueba?",area_responsable,area_responsable_08
+¿quiien lo aprueba?,area_responsable,area_responsable_08
+¿qué área es la dueña del dato?,area_responsable,area_responsable_09
+que area es la duena del dato,area_responsable,area_responsable_09
+"una pregunta, ¿qué área es la dueña del dato?",area_responsable,area_responsable_09
+¿que area es la uena del dato?,area_responsable,area_responsable_09
+¿a quién le pregunto?,area_responsable,area_responsable_10
+a quien le pregunto,area_responsable,area_responsable_10
+"disculpa, ¿a quién le pregunto?",area_responsable,area_responsable_10
+¿a quien le pregunot?,area_responsable,area_responsable_10
+¿quién da la validación final?,area_responsable,area_responsable_11
+quien da la validacion final,area_responsable,area_responsable_11
+oye ¿quién da la validación final?,area_responsable,area_responsable_11
+¿quien da la validacion finla?,area_responsable,area_responsable_11
+¿con quién lo reviso?,area_responsable,area_responsable_12
+con quien lo reviso,area_responsable,area_responsable_12
+"disculpa, ¿con quién lo reviso?",area_responsable,area_responsable_12
+¿con quie lo reviso?,area_responsable,area_responsable_12
+¿quién tiene la decisión?,area_responsable,area_responsable_13
+quien tiene la decision,area_responsable,area_responsable_13
+por favor ¿quién tiene la decisión?,area_responsable,area_responsable_13
+¿quien tiene la decisiion?,area_responsable,area_responsable_13
+¿a qué área corresponde?,area_responsable,area_responsable_14
+a que area corresponde,area_responsable,area_responsable_14
+"oiga, ¿a qué área corresponde?",area_responsable,area_responsable_14
+¿a que area correspodne?,area_responsable,area_responsable_14
+¿quién me puede confirmar?,area_responsable,area_responsable_15
+quien me puede confirmar,area_responsable,area_responsable_15
+"disculpa, ¿quién me puede confirmar?",area_responsable,area_responsable_15
+¿quen me puede confirmar?,area_responsable,area_responsable_15
+¿cuál sería el área correspondiente?,area_responsable,area_responsable_16
+cual seria el area correspondiente,area_responsable,area_responsable_16
+"una pregunta, ¿cuál sería el área correspondiente?",area_responsable,area_responsable_16
+¿cual seria el area corespondiente?,area_responsable,area_responsable_16
+¿quién valida la clasificación?,area_responsable,area_responsable_17
+quien valida la clasificacion,area_responsable,area_responsable_17
+"una pregunta, ¿quién valida la clasificación?",area_responsable,area_responsable_17
+¿quien valida la clsaificacion?,area_responsable,area_responsable_17
+¿a qué área le escribo?,area_responsable,area_responsable_18
+a que area le escribo,area_responsable,area_responsable_18
+"disculpa, ¿a qué área le escribo?",area_responsable,area_responsable_18
+¿a qe area le escribo?,area_responsable,area_responsable_18
+¿quién aprueba la categoría?,area_responsable,area_responsable_19
+quien aprueba la categoria,area_responsable,area_responsable_19
+"oiga, ¿quién aprueba la categoría?",area_responsable,area_responsable_19
+¿quien apreuba la categoria?,area_responsable,area_responsable_19
+¿con quién escalo el caso?,area_responsable,area_responsable_20
+con quien escalo el caso,area_responsable,area_responsable_20
+por favor ¿con quién escalo el caso?,area_responsable,area_responsable_20
+¿con quien esaclo el caso?,area_responsable,area_responsable_20
+¿qué área revisa la solicitud?,area_responsable,area_responsable_21
+que area revisa la solicitud,area_responsable,area_responsable_21
+oye ¿qué área revisa la solicitud?,area_responsable,area_responsable_21
+¿que area revisa la soliicitud?,area_responsable,area_responsable_21
+¿quién es el dueño del estándar?,area_responsable,area_responsable_22
+quien es el dueno del estandar,area_responsable,area_responsable_22
+oye ¿quién es el dueño del estándar?,area_responsable,area_responsable_22
+¿quien es e dueno del estandar?,area_responsable,area_responsable_22
+¿a quién le pregunto si tengo dudas?,area_responsable,area_responsable_23
+a quien le pregunto si tengo dudas,area_responsable,area_responsable_23
+"disculpa, ¿a quién le pregunto si tengo dudas?",area_responsable,area_responsable_23
+¿a quine le pregunto si tengo dudas?,area_responsable,area_responsable_23
+¿quién da el visto bueno final?,area_responsable,area_responsable_24
+quien da el visto bueno final,area_responsable,area_responsable_24
+por favor ¿quién da el visto bueno final?,area_responsable,area_responsable_24
+¿quien da el visto buneo final?,area_responsable,area_responsable_24
+¿qué equipo es responsable de los catálogos?,area_responsable,area_responsable_25
+que equipo es responsable de los catalogos,area_responsable,area_responsable_25
+"una pregunta, ¿qué equipo es responsable de los catálogos?",area_responsable,area_responsable_25
+¿que equipo es responsable de los cataloogs?,area_responsable,area_responsable_25
+¿con quién confirmo la subcategoría?,area_responsable,area_responsable_26
+con quien confirmo la subcategoria,area_responsable,area_responsable_26
+"una pregunta, ¿con quién confirmo la subcategoría?",area_responsable,area_responsable_26
+¿con quien confirmmo la subcategoria?,area_responsable,area_responsable_26
+¿quién decide si la clasificación es correcta?,area_responsable,area_responsable_27
+quien decide si la clasificacion es correcta,area_responsable,area_responsable_27
+"disculpa, ¿quién decide si la clasificación es correcta?",area_responsable,area_responsable_27
+¿quien decide si la cllasificacion es correcta?,area_responsable,area_responsable_27
+¿a dónde mando la solicitud?,area_responsable,area_responsable_28
+a donde mando la solicitud,area_responsable,area_responsable_28
+"oiga, ¿a dónde mando la solicitud?",area_responsable,area_responsable_28
+¿a dondee mando la solicitud?,area_responsable,area_responsable_28
+¿quién atiende los casos ambiguos?,area_responsable,area_responsable_29
+quien atiende los casos ambiguos,area_responsable,area_responsable_29
+por favor ¿quién atiende los casos ambiguos?,area_responsable,area_responsable_29
+¿quien atiende los casos mabiguos?,area_responsable,area_responsable_29
+aquí está la foto,analizar_imagen,analizar_imagen_00
+aqui esta la foto,analizar_imagen,analizar_imagen_00
+por favor aquí está la foto,analizar_imagen,analizar_imagen_00
+aquui esta la foto,analizar_imagen,analizar_imagen_00
+adjunto la imagen,analizar_imagen,analizar_imagen_01
+"disculpa, adjunto la imagen",analizar_imagen,analizar_imagen_01
+adjunt ola imagen,analizar_imagen,analizar_imagen_01
+¿qué ves en la foto?,analizar_imagen,analizar_imagen_02
+que ves en la foto,analizar_imagen,analizar_imagen_02
+"una pregunta, ¿qué ves en la foto?",analizar_imagen,analizar_imagen_02
+¿quue ves en la foto?,analizar_imagen,analizar_imagen_02
+¿de qué tipo es el empaque de la imagen?,analizar_imagen,analizar_imagen_03
+de que tipo es el empaque de la imagen,analizar_imagen,analizar_imagen_03
+"una pregunta, ¿de qué tipo es el empaque de la imagen?",analizar_imagen,analizar_imagen_03
+¿de que tipo es el empaque de la imaegn?,analizar_imagen,analizar_imagen_03
+revisa esta imagen del producto,analizar_imagen,analizar_imagen_04
+"oiga, revisa esta imagen del producto",analizar_imagen,analizar_imagen_04
+revisa esta imagen del prodducto,analizar_imagen,analizar_imagen_04
+analiza la fotografía,analizar_imagen,analizar_imagen_05
+analiza la fotografia,analizar_imagen,analizar_imagen_05
+por favor analiza la fotografía,analizar_imagen,analizar_imagen_05
+analiza la fotogrfaia,analizar_imagen,analizar_imagen_05
+¿qué envase tiene?,analizar_imagen,analizar_imagen_06
+que envase tiene,analizar_imagen,analizar_imagen_06
+"disculpa, ¿qué envase tiene?",analizar_imagen,analizar_imagen_06
+¿que envaase tiene?,analizar_imagen,analizar_imagen_06
+"¿es botella, lata, caja o bolsa?",analizar_imagen,analizar_imagen_07
+"es botella, lata, caja o bolsa",analizar_imagen,analizar_imagen_07
+"oiga, ¿es botella, lata, caja o bolsa?",analizar_imagen,analizar_imagen_07
+"¿es botella, lata, caja o bbolsa?",analizar_imagen,analizar_imagen_07
+dime qué empaque es,analizar_imagen,analizar_imagen_08
+dime que empaque es,analizar_imagen,analizar_imagen_08
+"disculpa, dime qué empaque es",analizar_imagen,analizar_imagen_08
+dime qu empaque es,analizar_imagen,analizar_imagen_08
+checa la imagen,analizar_imagen,analizar_imagen_09
+por favor checa la imagen,analizar_imagen,analizar_imagen_09
+checa la imaggen,analizar_imagen,analizar_imagen_09
+¿puedes ver la foto?,analizar_imagen,analizar_imagen_10
+puedes ver la foto,analizar_imagen,analizar_imagen_10
+por favor ¿puedes ver la foto?,analizar_imagen,analizar_imagen_10
+¿puedes ver la fotto?,analizar_imagen,analizar_imagen_10
+te paso una imagen,analizar_imagen,analizar_imagen_11
+oye te paso una imagen,analizar_imagen,analizar_imagen_11
+te paso nua imagen,analizar_imagen,analizar_imagen_11
+¿qué detectas en la imagen?,analizar_imagen,analizar_imagen_12
+que detectas en la imagen,analizar_imagen,analizar_imagen_12
+"disculpa, ¿qué detectas en la imagen?",analizar_imagen,analizar_imagen_12
+¿que detectas en lla imagen?,analizar_imagen,analizar_imagen_12
+identifica el tipo de envase,analizar_imagen,analizar_imagen_13
+por favor identifica el tipo de envase,analizar_imagen,analizar_imagen_13
+identifica el tipo e envase,analizar_imagen,analizar_imagen_13
+foto del producto,analizar_imagen,analizar_imagen_14
+por favor foto del producto,analizar_imagen,analizar_imagen_14
+foto del prdoucto,analizar_imagen,analizar_imagen_14
+¿qué presentación aparece en la foto?,analizar_imagen,analizar_imagen_15
+que presentacion aparece en la foto,analizar_imagen,analizar_imagen_15
+"una pregunta, ¿qué presentación aparece en la foto?",analizar_imagen,analizar_imagen_15
+¿que presentacion aparece en la foo?,analizar_imagen,analizar_imagen_15
+analiza esta imagen,analizar_imagen,analizar_imagen_16
+"disculpa, analiza esta imagen",analizar_imagen,analizar_imagen_16
+anlaiza esta imagen,analizar_imagen,analizar_imagen_16
+te mando la foto del producto,analizar_imagen,analizar_imagen_17
+"disculpa, te mando la foto del producto",analizar_imagen,analizar_imagen_17
+t emando la foto del producto,analizar_imagen,analizar_imagen_17
+¿qué empaque ves en la imagen?,analizar_imagen,analizar_imagen_18
+que empaque ves en la imagen,analizar_imagen,analizar_imagen_18
+por favor ¿qué empaque ves en la imagen?,analizar_imagen,analizar_imagen_18
+¿que empaque ves e nla imagen?,analizar_imagen,analizar_imagen_18
+revisa la foto,analizar_imagen,analizar_imagen_19
+por favor revisa la foto,analizar_imagen,analizar_imagen_19
+revvisa la foto,analizar_imagen,analizar_imagen_19
+¿qué tipo de envase es?,analizar_imagen,analizar_imagen_20
+que tipo de envase es,analizar_imagen,analizar_imagen_20
+"una pregunta, ¿qué tipo de envase es?",analizar_imagen,analizar_imagen_20
+¿que tip ode envase es?,analizar_imagen,analizar_imagen_20
+clasifica la imagen,analizar_imagen,analizar_imagen_21
+"disculpa, clasifica la imagen",analizar_imagen,analizar_imagen_21
+clasifica la magen,analizar_imagen,analizar_imagen_21
+adjunto una imagen del producto,analizar_imagen,analizar_imagen_22
+"una pregunta, adjunto una imagen del producto",analizar_imagen,analizar_imagen_22
+adjunto una imagen del proudcto,analizar_imagen,analizar_imagen_22
+¿la imagen es una botella o una lata?,analizar_imagen,analizar_imagen_23
+la imagen es una botella o una lata,analizar_imagen,analizar_imagen_23
+"disculpa, ¿la imagen es una botella o una lata?",analizar_imagen,analizar_imagen_23
+¿la imagen es uan botella o una lata?,analizar_imagen,analizar_imagen_23
+mira esta fotografía,analizar_imagen,analizar_imagen_24
+mira esta fotografia,analizar_imagen,analizar_imagen_24
+"disculpa, mira esta fotografía",analizar_imagen,analizar_imagen_24
+miar esta fotografia,analizar_imagen,analizar_imagen_24
+identifica el empaque de la foto,analizar_imagen,analizar_imagen_25
+oye identifica el empaque de la foto,analizar_imagen,analizar_imagen_25
+identifiac el empaque de la foto,analizar_imagen,analizar_imagen_25
+¿qué presentación tiene el producto de la imagen?,analizar_imagen,analizar_imagen_26
+que presentacion tiene el producto de la imagen,analizar_imagen,analizar_imagen_26
+"una pregunta, ¿qué presentación tiene el producto de la imagen?",analizar_imagen,analizar_imagen_26
+¿que presentacion itene el producto de la imagen?,analizar_imagen,analizar_imagen_26
+"tengo una foto, ¿me ayudas?",analizar_imagen,analizar_imagen_27
+"tengo una foto, me ayudas",analizar_imagen,analizar_imagen_27
+"oye tengo una foto, ¿me ayudas?",analizar_imagen,analizar_imagen_27
+"tengo una foto, ¿me yudas?",analizar_imagen,analizar_imagen_27
+reconoce el envase,analizar_imagen,analizar_imagen_28
+oye reconoce el envase,analizar_imagen,analizar_imagen_28
+reconoce l envase,analizar_imagen,analizar_imagen_28
+sube la imagen y dime qué es,analizar_imagen,analizar_imagen_29
+sube la imagen y dime que es,analizar_imagen,analizar_imagen_29
+"una pregunta, sube la imagen y dime qué es",analizar_imagen,analizar_imagen_29
+sbe la imagen y dime que es,analizar_imagen,analizar_imagen_29
+dame estadísticas,estadisticas,estadisticas_00
+dame estadisticas,estadisticas,estadisticas_00
+"una pregunta, dame estadísticas",estadisticas,estadisticas_00
+dame estadistias,estadisticas,estadisticas_00
+¿cuántas veces te pregunté?,estadisticas,estadisticas_01
+cuantas veces te pregunte,estadisticas,estadisticas_01
+"una pregunta, ¿cuántas veces te pregunté?",estadisticas,estadisticas_01
+¿cuantas veces tte pregunte?,estadisticas,estadisticas_01
+resumen,estadisticas,estadisticas_02
+"disculpa, resumen",estadisticas,estadisticas_02
+reumen,estadisticas,estadisticas_02
+¿cómo va la sesión?,estadisticas,estadisticas_03
+como va la sesion,estadisticas,estadisticas_03
+"oiga, ¿cómo va la sesión?",estadisticas,estadisticas_03
+¿como va l asesion?,estadisticas,estadisticas_03
+muéstrame el conteo,estadisticas,estadisticas_04
+muestrame el conteo,estadisticas,estadisticas_04
+por favor muéstrame el conteo,estadisticas,estadisticas_04
+muetrame el conteo,estadisticas,estadisticas_04
+¿cuántas preguntas no supiste?,estadisticas,estadisticas_05
+cuantas preguntas no supiste,estadisticas,estadisticas_05
+oye ¿cuántas preguntas no supiste?,estadisticas,estadisticas_05
+¿cuantas preguntas no suppiste?,estadisticas,estadisticas_05
+informe de la sesión,estadisticas,estadisticas_06
+informe de la sesion,estadisticas,estadisticas_06
+"oiga, informe de la sesión",estadisticas,estadisticas_06
+informe de la esion,estadisticas,estadisticas_06
+indicadores de la conversación,estadisticas,estadisticas_07
+indicadores de la conversacion,estadisticas,estadisticas_07
+"disculpa, indicadores de la conversación",estadisticas,estadisticas_07
+indicadores de la convrsacion,estadisticas,estadisticas_07
+¿qué tanto hemos hablado?,estadisticas,estadisticas_08
+que tanto hemos hablado,estadisticas,estadisticas_08
+por favor ¿qué tanto hemos hablado?,estadisticas,estadisticas_08
+¿que tanto hemos halbado?,estadisticas,estadisticas_08
+totales de la sesión,estadisticas,estadisticas_09
+totales de la sesion,estadisticas,estadisticas_09
+"una pregunta, totales de la sesión",estadisticas,estadisticas_09
+totales dee la sesion,estadisticas,estadisticas_09
+¿cuántos mensajes van?,estadisticas,estadisticas_10
+cuantos mensajes van,estadisticas,estadisticas_10
+oye ¿cuántos mensajes van?,estadisticas,estadisticas_10
+¿cuantos mensajes vvan?,estadisticas,estadisticas_10
+resultados de la sesión,estadisticas,estadisticas_11
+resultados de la sesion,estadisticas,estadisticas_11
+"oiga, resultados de la sesión",estadisticas,estadisticas_11
+resultdos de la sesion,estadisticas,estadisticas_11
+estadística de uso,estadisticas,estadisticas_12
+estadistica de uso,estadisticas,estadisticas_12
+"disculpa, estadística de uso",estadisticas,estadisticas_12
+estaditsica de uso,estadisticas,estadisticas_12
+quiero ver el resumen,estadisticas,estadisticas_13
+"una pregunta, quiero ver el resumen",estadisticas,estadisticas_13
+quiero ver el resmuen,estadisticas,estadisticas_13
+¿qué preguntas hice?,estadisticas,estadisticas_14
+que preguntas hice,estadisticas,estadisticas_14
+"una pregunta, ¿qué preguntas hice?",estadisticas,estadisticas_14
+¿que pregunntas hice?,estadisticas,estadisticas_14
+balance de la conversación,estadisticas,estadisticas_15
+balance de la conversacion,estadisticas,estadisticas_15
+por favor balance de la conversación,estadisticas,estadisticas_15
+balance de la connversacion,estadisticas,estadisticas_15
+estadísticas,estadisticas,estadisticas_16
+estadisticas,estadisticas,estadisticas_16
+oye estadísticas,estadisticas,estadisticas_16
+estaddisticas,estadisticas,estadisticas_16
+muéstrame las estadísticas,estadisticas,estadisticas_17
+muestrame las estadisticas,estadisticas,estadisticas_17
+"oiga, muéstrame las estadísticas",estadisticas,estadisticas_17
+muestrame las setadisticas,estadisticas,estadisticas_17
+¿cuántas preguntas te he hecho?,estadisticas,estadisticas_18
+cuantas preguntas te he hecho,estadisticas,estadisticas_18
+"una pregunta, ¿cuántas preguntas te he hecho?",estadisticas,estadisticas_18
+¿cuantas preguntas te he hechho?,estadisticas,estadisticas_18
+resumen de la sesión,estadisticas,estadisticas_19
+resumen de la sesion,estadisticas,estadisticas_19
+oye resumen de la sesión,estadisticas,estadisticas_19
+resumen de la sesoin,estadisticas,estadisticas_19
+¿qué intenciones detectaste?,estadisticas,estadisticas_20
+que intenciones detectaste,estadisticas,estadisticas_20
+"disculpa, ¿qué intenciones detectaste?",estadisticas,estadisticas_20
+¿que intencones detectaste?,estadisticas,estadisticas_20
+métricas de la conversación,estadisticas,estadisticas_21
+metricas de la conversacion,estadisticas,estadisticas_21
+"oiga, métricas de la conversación",estadisticas,estadisticas_21
+metricas de la conversacino,estadisticas,estadisticas_21
+¿cuántos mensajes llevamos?,estadisticas,estadisticas_22
+cuantos mensajes llevamos,estadisticas,estadisticas_22
+oye ¿cuántos mensajes llevamos?,estadisticas,estadisticas_22
+¿cuantos mensajes llevaoms?,estadisticas,estadisticas_22
+dame el resumen de la charla,estadisticas,estadisticas_23
+"disculpa, dame el resumen de la charla",estadisticas,estadisticas_23
+dame el resuen de la charla,estadisticas,estadisticas_23
+historial de la sesión,estadisticas,estadisticas_24
+historial de la sesion,estadisticas,estadisticas_24
+"oiga, historial de la sesión",estadisticas,estadisticas_24
+historial de l sesion,estadisticas,estadisticas_24
+¿cuántas consultas no entendiste?,estadisticas,estadisticas_25
+cuantas consultas no entendiste,estadisticas,estadisticas_25
+por favor ¿cuántas consultas no entendiste?,estadisticas,estadisticas_25
+¿cuantas consultas no enttendiste?,estadisticas,estadisticas_25
+reporte de la conversación,estadisticas,estadisticas_26
+reporte de la conversacion,estadisticas,estadisticas_26
+por favor reporte de la conversación,estadisticas,estadisticas_26
+reporte de la conversacin,estadisticas,estadisticas_26
+conteo de intenciones,estadisticas,estadisticas_27
+oye conteo de intenciones,estadisticas,estadisticas_27
+conteo de inttenciones,estadisticas,estadisticas_27
+¿cuánto tiempo llevamos?,estadisticas,estadisticas_28
+cuanto tiempo llevamos,estadisticas,estadisticas_28
+oye ¿cuánto tiempo llevamos?,estadisticas,estadisticas_28
+¿cuanto tiempo llevamos?,estadisticas,estadisticas_28
+estado de la sesión,estadisticas,estadisticas_29
+estado de la sesion,estadisticas,estadisticas_29
+por favor estado de la sesión,estadisticas,estadisticas_29
+esttado de la sesion,estadisticas,estadisticas_29
+crea el material en el sistema,fuera_alcance,fuera_alcance_00
+"una pregunta, crea el material en el sistema",fuera_alcance,fuera_alcance_00
+crea el material n el sistema,fuera_alcance,fuera_alcance_00
+aprueba la categoría en EBX,fuera_alcance,fuera_alcance_01
+aprueba la categoria en EBX,fuera_alcance,fuera_alcance_01
+por favor aprueba la categoría en EBX,fuera_alcance,fuera_alcance_01
+aprueab la categoria en EBX,fuera_alcance,fuera_alcance_01
+¿cuánto cuesta una caja de refrescos?,fuera_alcance,fuera_alcance_02
+cuanto cuesta una caja de refrescos,fuera_alcance,fuera_alcance_02
+"una pregunta, ¿cuánto cuesta una caja de refrescos?",fuera_alcance,fuera_alcance_02
+¿cuanto cuesta una caaj de refrescos?,fuera_alcance,fuera_alcance_02
+¿cuál es la receta de la bebida?,fuera_alcance,fuera_alcance_03
+cual es la receta de la bebida,fuera_alcance,fuera_alcance_03
+"una pregunta, ¿cuál es la receta de la bebida?",fuera_alcance,fuera_alcance_03
+¿cual es lla receta de la bebida?,fuera_alcance,fuera_alcance_03
+pide una pizza,fuera_alcance,fuera_alcance_04
+"disculpa, pide una pizza",fuera_alcance,fuera_alcance_04
+pide uan pizza,fuera_alcance,fuera_alcance_04
+¿qué día es hoy?,fuera_alcance,fuera_alcance_05
+que dia es hoy,fuera_alcance,fuera_alcance_05
+"una pregunta, ¿qué día es hoy?",fuera_alcance,fuera_alcance_05
+¿quee dia es hoy?,fuera_alcance,fuera_alcance_05
+actualiza el sistema por mí,fuera_alcance,fuera_alcance_06
+actualiza el sistema por mi,fuera_alcance,fuera_alcance_06
+oye actualiza el sistema por mí,fuera_alcance,fuera_alcance_06
+actuaiza el sistema por mi,fuera_alcance,fuera_alcance_06
+¿cuál es el teléfono de recursos humanos?,fuera_alcance,fuera_alcance_07
+cual es el telefono de recursos humanos,fuera_alcance,fuera_alcance_07
+"disculpa, ¿cuál es el teléfono de recursos humanos?",fuera_alcance,fuera_alcance_07
+¿cual es el telefono de recursos humanso?,fuera_alcance,fuera_alcance_07
+programa una junta,fuera_alcance,fuera_alcance_08
+"una pregunta, programa una junta",fuera_alcance,fuera_alcance_08
+proograma una junta,fuera_alcance,fuera_alcance_08
+¿quién es el presidente?,fuera_alcance,fuera_alcance_09
+quien es el presidente,fuera_alcance,fuera_alcance_09
+oye ¿quién es el presidente?,fuera_alcance,fuera_alcance_09
+¿quien es el rpesidente?,fuera_alcance,fuera_alcance_09
+dame las ventas del mes,fuera_alcance,fuera_alcance_10
+oye dame las ventas del mes,fuera_alcance,fuera_alcance_10
+dame las ventas dell mes,fuera_alcance,fuera_alcance_10
+escribe un poema,fuera_alcance,fuera_alcance_11
+"una pregunta, escribe un poema",fuera_alcance,fuera_alcance_11
+escribe un pooema,fuera_alcance,fuera_alcance_11
+¿cómo invierto mi dinero?,fuera_alcance,fuera_alcance_12
+como invierto mi dinero,fuera_alcance,fuera_alcance_12
+"una pregunta, ¿cómo invierto mi dinero?",fuera_alcance,fuera_alcance_12
+¿como nivierto mi dinero?,fuera_alcance,fuera_alcance_12
+elimina el registro del producto,fuera_alcance,fuera_alcance_13
+por favor elimina el registro del producto,fuera_alcance,fuera_alcance_13
+elimina el registr del producto,fuera_alcance,fuera_alcance_13
+sube la clasificación directo a producción,fuera_alcance,fuera_alcance_14
+sube la clasificacion directo a produccion,fuera_alcance,fuera_alcance_14
+"oiga, sube la clasificación directo a producción",fuera_alcance,fuera_alcance_14
+sube la clasificacion diercto a produccion,fuera_alcance,fuera_alcance_14
+¿cuál es la contraseña del sistema?,fuera_alcance,fuera_alcance_15
+cual es la contrasena del sistema,fuera_alcance,fuera_alcance_15
+por favor ¿cuál es la contraseña del sistema?,fuera_alcance,fuera_alcance_15
+¿cual es la contrasena del istema?,fuera_alcance,fuera_alcance_15
+aprueba mi solicitud en el sistema,fuera_alcance,fuera_alcance_16
+"disculpa, aprueba mi solicitud en el sistema",fuera_alcance,fuera_alcance_16
+aprueba mi solicitud en el siistema,fuera_alcance,fuera_alcance_16
+da de alta el material en SAP,fuera_alcance,fuera_alcance_17
+"disculpa, da de alta el material en SAP",fuera_alcance,fuera_alcance_17
+da de lta el material en SAP,fuera_alcance,fuera_alcance_17
+¿cuál es el precio del producto?,fuera_alcance,fuera_alcance_18
+cual es el precio del producto,fuera_alcance,fuera_alcance_18
+oye ¿cuál es el precio del producto?,fuera_alcance,fuera_alcance_18
+¿cuaal es el precio del producto?,fuera_alcance,fuera_alcance_18
+¿cómo va el clima hoy?,fuera_alcance,fuera_alcance_19
+como va el clima hoy,fuera_alcance,fuera_alcance_19
+"disculpa, ¿cómo va el clima hoy?",fuera_alcance,fuera_alcance_19
+¿coo va el clima hoy?,fuera_alcance,fuera_alcance_19
+cuéntame un chiste,fuera_alcance,fuera_alcance_20
+cuentame un chiste,fuera_alcance,fuera_alcance_20
+por favor cuéntame un chiste,fuera_alcance,fuera_alcance_20
+cuentame u chiste,fuera_alcance,fuera_alcance_20
+¿cuántas unidades vendimos ayer?,fuera_alcance,fuera_alcance_21
+cuantas unidades vendimos ayer,fuera_alcance,fuera_alcance_21
+"disculpa, ¿cuántas unidades vendimos ayer?",fuera_alcance,fuera_alcance_21
+¿cuantas unidades vvendimos ayer?,fuera_alcance,fuera_alcance_21
+modifica el registro en el sistema productivo,fuera_alcance,fuera_alcance_22
+"oiga, modifica el registro en el sistema productivo",fuera_alcance,fuera_alcance_22
+modifica el registro en el sisteam productivo,fuera_alcance,fuera_alcance_22
+¿cuál es mi salario?,fuera_alcance,fuera_alcance_23
+cual es mi salario,fuera_alcance,fuera_alcance_23
+por favor ¿cuál es mi salario?,fuera_alcance,fuera_alcance_23
+¿cual es m isalario?,fuera_alcance,fuera_alcance_23
+reserva una sala de juntas,fuera_alcance,fuera_alcance_24
+oye reserva una sala de juntas,fuera_alcance,fuera_alcance_24
+reserva una sala de ujntas,fuera_alcance,fuera_alcance_24
+¿quién ganó el partido?,fuera_alcance,fuera_alcance_25
+quien gano el partido,fuera_alcance,fuera_alcance_25
+"disculpa, ¿quién ganó el partido?",fuera_alcance,fuera_alcance_25
+¿quien gano l partido?,fuera_alcance,fuera_alcance_25
+envía un correo a mi jefe,fuera_alcance,fuera_alcance_26
+envia un correo a mi jefe,fuera_alcance,fuera_alcance_26
+"una pregunta, envía un correo a mi jefe",fuera_alcance,fuera_alcance_26
+envia un ccorreo a mi jefe,fuera_alcance,fuera_alcance_26
+borra el producto del catálogo,fuera_alcance,fuera_alcance_27
+borra el producto del catalogo,fuera_alcance,fuera_alcance_27
+"disculpa, borra el producto del catálogo",fuera_alcance,fuera_alcance_27
+borra el prroducto del catalogo,fuera_alcance,fuera_alcance_27
+¿cuál es el inventario de la planta?,fuera_alcance,fuera_alcance_28
+cual es el inventario de la planta,fuera_alcance,fuera_alcance_28
+oye ¿cuál es el inventario de la planta?,fuera_alcance,fuera_alcance_28
+¿cual es el inventario de la pplanta?,fuera_alcance,fuera_alcance_28
+traduce este texto al inglés,fuera_alcance,fuera_alcance_29
+traduce este texto al ingles,fuera_alcance,fuera_alcance_29
+"oiga, traduce este texto al inglés",fuera_alcance,fuera_alcance_29
+traduce este texto al inglles,fuera_alcance,fuera_alcance_29

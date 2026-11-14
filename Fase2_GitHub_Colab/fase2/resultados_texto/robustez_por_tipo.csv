@@ -1,0 +1,13 @@
+tipo_variacion,mean,count
+abreviatura,1.0,2
+coloquial,0.625,8
+descripcion incompleta,0.6666666666666666,3
+error ortografico,0.8,5
+fuera de dominio,0.0,1
+marca/termino comercial,0.75,4
+parafrasis,0.9,10
+seguimiento,1.0,1
+sin acentos,1.0,2
+sin signos,1.0,2
+sinonimo,1.0,6
+sistema productivo,0.0,1

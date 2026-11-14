@@ -1,0 +1,64 @@
+{
+  "frases_totales": 1686,
+  "grupos": 452,
+  "intenciones": [
+    "agradecimiento",
+    "analizar_imagen",
+    "area_responsable",
+    "ayuda",
+    "campos_referencia",
+    "definicion_categoria",
+    "definicion_subcategoria",
+    "despedida",
+    "ejemplo_clasificacion",
+    "estadisticas",
+    "fuera_alcance",
+    "orientar_clasificacion",
+    "producto_mixto",
+    "saludo",
+    "valor_nuevo"
+  ],
+  "entrenamiento": 1352,
+  "prueba": 334,
+  "robustez": 45,
+  "ganador": "TF-IDF palabras+caracteres + SVM lineal",
+  "metricas_prueba": {
+    "accuracy": 0.7724550898203593,
+    "precision_macro": 0.7682916357364574,
+    "recall_macro": 0.7699094115760783,
+    "f1_macro": 0.7457956232089595
+  },
+  "metricas_robustez": {
+    "accuracy": 0.8,
+    "precision_macro": 0.836031746031746,
+    "recall_macro": 0.807142857142857,
+    "f1_macro": 0.7830158730158732
+  },
+  "ejemplo_pipeline": {
+    "original": "¿Cómo puedo clasificar una bebida energética nueva?",
+    "normalizado": "como puedo clasificar una bebida energetica nueva",
+    "tokens": [
+      "como",
+      "puedo",
+      "clasificar",
+      "una",
+      "bebida",
+      "energetica",
+      "nueva"
+    ],
+    "sin_stopwords": [
+      "como",
+      "clasificar",
+      "bebida",
+      "energetica",
+      "nueva"
+    ],
+    "stemming": [
+      "com",
+      "clasific",
+      "beb",
+      "energet",
+      "nuev"
+    ]
+  }
+}

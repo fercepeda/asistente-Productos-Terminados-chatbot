@@ -1,0 +1,10 @@
+texto,intencion,tipo_variacion,prediccion
+"te pasaste, muy buena info",agradecimiento,coloquial,saludo
+no se ni por donde empezar,ayuda,coloquial,valor_nuevo
+sucategoria que es,definicion_subcategoria,error ortografico,definicion_categoria
+que info ocupas para darme la categoria,campos_referencia,coloquial,definicion_categoria
+viene un refresco y unas papas en la misma promo,producto_mixto,parafrasis,orientar_clasificacion
+clasifica un producto nuevo,orientar_clasificacion,descripcion incompleta,ejemplo_clasificacion
+autoriza el alta en EBX,fuera_alcance,sistema productivo,area_responsable
+cuanto cuesta una coca,fuera_alcance,marca/termino comercial,estadisticas
+que hora es,fuera_alcance,fuera de dominio,ayuda
