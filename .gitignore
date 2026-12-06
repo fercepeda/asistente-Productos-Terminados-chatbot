@@ -1,0 +1,5 @@
+__pycache__/ 
+*.keras 
+*.joblib 
+logs/ 
+evidencias/
