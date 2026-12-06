@@ -1,0 +1,4 @@
+# Streamlit Community Cloud (solo la interfaz; los modelos viven en la API)
+streamlit>=1.46
+requests>=2.31
+pandas>=2.0
