@@ -4,7 +4,7 @@ Asistente que orienta la **Categoría y Subcategoría de Producto Terminado** (A
 estándar AC-GL-DS2010. Es una herramienta de orientación: **no registra ni aprueba nada en EBX/SAP**; la
 validación final la hace Gobierno de Datos.
 
-**App pública:** PENDIENTE_URL_STREAMLIT
+**App pública:** https://asistente-appuctos-terminados-chatbot-b4bbb4flaerdjzcjslkhrv.streamlit.app
 
 ## Evolución del proyecto
 | Etapa | Carpeta / archivo | Contenido |
