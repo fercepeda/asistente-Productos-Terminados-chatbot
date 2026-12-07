@@ -1,9 +1,9 @@
-# API Flask. En Colab, TensorFlow, scikit-learn, numpy y Pillow ya vienen instalados:
+# API Flask. En Colab, TensorFlow, scikit-learn, numpy, Pillow y torch ya vienen instalados:
 # NO los reinstales para no romper la versión con la que se entrenaron los modelos.
 flask>=3.0
 nltk>=3.8
 joblib>=1.3
-# Fuera de Colab (VM/local) descomenta y usa las MISMAS versiones del entrenamiento:
-# tensorflow==2.x.x
-# scikit-learn==1.x.x
-# pillow numpy
+# Lector de etiquetas (OCR). EasyOCR es el motor preferido; pytesseract es el respaldo
+# (requiere: apt-get install -y tesseract-ocr tesseract-ocr-spa).
+easyocr>=1.7
+pytesseract>=0.3

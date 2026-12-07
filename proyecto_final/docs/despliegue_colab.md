@@ -1,24 +1,15 @@
-# Despliegue: API Flask (Colab) + Cloudflare Tunnel + Streamlit Community Cloud
+# Despliegue: API Flask (Colab) + Cloudflare Tunnel + Streamlit Community Cloud (agente v4)
 
 ```
 Usuario ──► Streamlit Community Cloud (app/streamlit_app.py)
-                 │ HTTPS (requests, timeout, manejo de errores)
+                 │ HTTPS
                  ▼
           Cloudflare Tunnel (https://xxxx.trycloudflare.com)
                  ▼
-          API REST Flask :5000 (Colab) ──► Agente híbrido ──► Chatbot NLP (SVM)
-                                                        └──► Clasificador visual (EfficientNetB0)
-```
-
-## Paso 0 · Exportar modelos (una sola vez, en el notebook de la Fase 2 después de entrenar)
-```python
-from google.colab import drive; drive.mount("/content/drive")
-import os, json, shutil
-D = "/content/drive/MyDrive/asistente_pt/modelos"
-os.makedirs(D, exist_ok=True)
-modelo.save(f"{D}/modelo_empaques.keras")
-shutil.copy("resultados_texto/modelo_intenciones.joblib", D)
-json.dump(resultados_vision, open(f"{D}/resultados_visuales.json", "w"))
+          API REST Flask :5000 (Colab) ──► Agente híbrido v4 ──► Chatbot NLP (SVM + reglas AC-GL-DS2010)
+                                                           ├──► Clasificador visual (EfficientNetB0)
+                                                           ├──► Lector de etiquetas OCR (EasyOCR / Tesseract)
+                                                           └──► Diccionario de marcas del agente
 ```
 
 ## Paso 1 · Levantar la API en Colab
@@ -29,16 +20,19 @@ from google.colab import drive; drive.mount("/content/drive")
 %cd /content/repo/proyecto_final
 !mkdir -p fase2/modelos imagenes_prueba
 !cp /content/drive/MyDrive/asistente_pt/modelos/* fase2/modelos/
-!cp /content/*.jpg imagenes_prueba/
+!apt-get -qq install -y tesseract-ocr tesseract-ocr-spa > /dev/null
 !pip install -q -r requirements-api.txt
 import subprocess, time, os
-os.environ["API_KEY"] = ""          # opcional: si pones llave, úsala también en los Secrets de Streamlit
+os.environ["API_KEY"] = ""
+os.environ["LIMITE_POR_MIN"] = "1000"
+os.environ["OCR_MOTOR"] = "auto"      # auto | easyocr | tesseract | ninguno
 api = subprocess.Popen(["python", "-m", "api.app"], stdout=open("api.log", "w"), stderr=subprocess.STDOUT)
-time.sleep(30)
+time.sleep(90)                        # EasyOCR descarga sus modelos la primera vez
 !curl -s localhost:5000/health
 ```
+En `/health`, `tiempos_carga` debe mostrar `ocr_easyocr` (o `ocr_tesseract` como respaldo).
 
-## Paso 2 · Exponerla con Cloudflare Tunnel
+## Paso 2 · Cloudflare Tunnel
 ```python
 !wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O cloudflared && chmod +x cloudflared
 import re
@@ -47,30 +41,16 @@ tunel = subprocess.Popen(["./cloudflared", "tunnel", "--url", "http://localhost:
 time.sleep(12)
 URL = re.search(r"https://[\w-]+\.trycloudflare\.com", open("tunel.log").read()).group()
 print("API pública:", URL)
-!curl -s {URL}/health
 ```
-⚠️ La URL de trycloudflare cambia cada vez que se reinicia el túnel: actualiza el Secret `API_URL` en Streamlit.
-Mantén la pestaña de Colab abierta durante la revisión y la grabación del video.
+⚠️ La URL cambia si se reinicia el túnel: actualiza el Secret `API_URL` en Streamlit.
 
 ## Paso 3 · Streamlit Community Cloud
-- share.streamlit.io → **Create app** → repositorio `asistente-Productos-Terminados-chatbot`, rama `main`.
-- Main file path: `proyecto_final/app/streamlit_app.py`.
-- Advanced settings → **Secrets**: `API_URL = "https://....trycloudflare.com"`.
-- Deploy → copia la URL pública `https://....streamlit.app`.
+Main file path: `proyecto_final/app/streamlit_app.py` · Secrets: `API_URL = "https://....trycloudflare.com"`.
 
-## Paso 4 · Evidencias (desde Colab, con la API arriba)
+## Paso 4 · Evidencias
 ```python
 !python scripts/pruebas_funcionales.py --url {URL} --imgs imagenes_prueba
 !python scripts/prueba_carga.py --url {URL} --img imagenes_prueba/lata.jpg
-!tail -5 logs/api.jsonl
+!python -m pytest -q tests/
 !zip -r evidencias.zip evidencias logs
-```
-Capturas sugeridas: /health en el navegador, salida del túnel, panel de Streamlit Cloud (deploy OK),
-app funcionando, traza del agente, pestaña Monitoreo, salida de las pruebas.
-
-## Local (opcional)
-```
-python -m api.app                      # terminal 1
-streamlit run app/streamlit_app.py     # terminal 2
-python -m pytest -q tests/             # pruebas unitarias del agente
 ```
