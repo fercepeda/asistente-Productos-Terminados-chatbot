@@ -5,12 +5,13 @@ Espera esta estructura:
   fase2/
     nlp_pt.py, asistente_pt.py, clasificador_visual.py      <- código Fase 2
     modelos/modelo_intenciones.joblib                         <- SVM calibrado
-    modelos/modelo_empaques.keras                             <- EfficientNetB0 entrenado
+    modelos/modelo_empaques.keras   (Colab, TensorFlow)       <- EfficientNetB0 entrenado
+    modelos/modelo_empaques.tflite  (VM ligera, LiteRT)       <- mismo modelo convertido
     modelos/resultados_visuales.json, metricas_texto.json     <- métricas (opcional)
 
-Componentes opcionales (si fallan, la API sigue en modo DEGRADADO):
-  - clasificador visual (TensorFlow)
-  - lector de etiquetas OCR (EasyOCR o Tesseract). Variable OCR_MOTOR = auto | easyocr | tesseract | ninguno
+Visión: si existe el .tflite se usa LiteRT (no necesita TensorFlow); si no, el .keras con TensorFlow.
+OCR: variable OCR_MOTOR = auto | easyocr | tesseract | ninguno.
+Si visión u OCR fallan, la API sigue en modo DEGRADADO.
 """
 import json
 import logging
@@ -32,6 +33,7 @@ class Servicios:
     def __init__(self):
         self.chatbot = None
         self.vision = None
+        self.motor_vision = None
         self.ocr = None
         self.motor_ocr = None
         self.agente = None
@@ -43,6 +45,17 @@ class Servicios:
         if self.chatbot and self.vision:
             return "ok"
         return "degradado" if self.chatbot else "caido"
+
+    def _cargar_vision(self):
+        ruta_lite = os.path.join(DIR_MODELOS, "modelo_empaques.tflite")
+        if os.path.exists(ruta_lite):
+            from api.vision_lite import crear_clasificador_lite
+            self.vision, self.motor_vision = crear_clasificador_lite(ruta_lite), "tflite"
+            return
+        import tensorflow as tf
+        import clasificador_visual as cv
+        modelo = tf.keras.models.load_model(os.path.join(DIR_MODELOS, "modelo_empaques.keras"))
+        self.vision, self.motor_vision = cv.crear_clasificador(modelo), "keras"
 
     def cargar(self):
         from agente.agente_pt import AgentePT, EMPAQUE_COMPATIBLE_DEFAULT
@@ -60,11 +73,8 @@ class Servicios:
 
         t = time.perf_counter()
         try:
-            import tensorflow as tf
-            import clasificador_visual as cv
-            modelo = tf.keras.models.load_model(os.path.join(DIR_MODELOS, "modelo_empaques.keras"))
-            self.vision = cv.crear_clasificador(modelo)
-            self.tiempos_carga["vision"] = round(time.perf_counter() - t, 2)
+            self._cargar_vision()
+            self.tiempos_carga[f"vision_{self.motor_vision}"] = round(time.perf_counter() - t, 2)
         except Exception as e:  # noqa: BLE001
             self.errores_carga["vision"] = repr(e)
             log.exception("No se pudo cargar el clasificador visual (modo degradado)")
@@ -88,7 +98,7 @@ class Servicios:
         return self
 
     def metricas_modelos(self) -> dict:
-        salida = {"motor_ocr": self.motor_ocr}
+        salida = {"motor_vision": self.motor_vision, "motor_ocr": self.motor_ocr}
         for nombre in ("resultados_visuales.json", "metricas_texto.json"):
             ruta = os.path.join(DIR_MODELOS, nombre)
             if os.path.exists(ruta):

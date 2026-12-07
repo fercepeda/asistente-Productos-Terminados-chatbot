@@ -1,0 +1,10 @@
+# API en una VM pequeña (1 GB de RAM) sin TensorFlow: el modelo visual corre en TFLite (LiteRT).
+# scikit-learn DEBE ser la misma versión con la que se entrenó el .joblib (ver instalar_api_vm.sh).
+flask>=3.0
+gunicorn>=22
+nltk>=3.8
+joblib>=1.3
+numpy
+pillow
+pytesseract>=0.3
+ai-edge-litert
