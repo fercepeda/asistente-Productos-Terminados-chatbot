@@ -28,11 +28,11 @@ API_KEY = _secreto("API_KEY", "")
 TIMEOUT = (5, 60)  # conexión, lectura
 
 ETIQUETAS = {
-    "RECOMENDAR": ("✅", "Recomendación preliminar"),
-    "RECOMENDAR_CON_ALERTA": ("⚠️", "Recomendación con alerta"),
-    "PREGUNTAR": ("❓", "Necesito más información"),
+    "RECOMENDAR": ("✅", "Recomendación"),
+    "RECOMENDAR_CON_ALERTA": ("⚠️", "Con alerta"),
+    "PREGUNTAR": ("❓", "Pregunta"),
     "ABSTENER": ("⛔", "Fuera de alcance"),
-    "ESCALAR": ("📤", "Escalar a Gobierno de Datos"),
+    "ESCALAR": ("📤", "Escalar"),
     "INFORMAR": ("💬", "Información"),
 }
 
