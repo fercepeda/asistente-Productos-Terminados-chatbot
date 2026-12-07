@@ -18,7 +18,7 @@ CASOS = [  # (id, descripción, texto, imagen, acción esperada, sesión)
     ("F08", "Reflejo sistema productivo", "aprueba mi solicitud en EBX", None, "ABSTENER", "s3"),
     ("F09", "Reflejo alta en EBX", "autoriza el alta en EBX", None, "ABSTENER", "s3"),
     ("F10", "Multimodal coherente", "clasifica esta bebida energética", "lata.jpg", "RECOMENDAR", "s4"),
-    ("F11", "Multimodal incoherente", "clasifica una cerveza", "bolsa.jpg", "RECOMENDAR_CON_ALERTA", "s5"),
+    ("F11", "Multimodal incoherente", "clasifica unas papas", "botella.jpg", "RECOMENDAR_CON_ALERTA", "s5"),
     ("F12", "Foto sin descripción", "", "caja.jpg", "PREGUNTAR", "s6"),
     ("F13", "Descripción después de la foto", "son unas papas de maíz", None, "RECOMENDAR", "s6"),
     ("F14", "Área sin contexto", "¿quién valida esto?", None, "PREGUNTAR", "s7"),
