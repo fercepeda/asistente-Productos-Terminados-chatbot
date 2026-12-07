@@ -1,5 +1,5 @@
 """
-Agente inteligente HÍBRIDO del Asistente PT (Proyecto final).
+Agente inteligente HÍBRIDO Asistente PT (Proyecto final).
 
 Coordina tres componentes:
   - Chatbot NLP (clasificador de intenciones SVM + base de conocimiento AC-GL-DS2010)
@@ -15,13 +15,6 @@ Arquitectura:
                         (dar una orientación validada) y lo ejecuta.
   5. Decisión        -> RECOMENDAR, RECOMENDAR_CON_ALERTA, PREGUNTAR,
                         ABSTENER, ESCALAR o INFORMAR.
-
-Cada paso queda en la "traza", que la API regresa y Streamlit muestra.
-
-v3.1.0: adaptador alineado con asistente_pt.py real de la Fase 2
-  - orientar() regresa "reglas" (lista), "motivo", "opciones" y "por_marca".
-  - el clasificador visual puede regresar tupla (clase, confianza) o dict.
-  - "falta_informacion" ahora pregunta el contenido en vez de escalar.
 """
 from __future__ import annotations
 
@@ -32,7 +25,7 @@ import unicodedata
 from dataclasses import dataclass, field
 from typing import Any, Callable, Optional
 
-VERSION_AGENTE = "3.1.0"
+VERSION_AGENTE = "3.2.0"
 UMBRAL_INTENCION = 0.40
 UMBRAL_IMAGEN = 0.60
 MAX_CARACTERES = 500
@@ -60,6 +53,9 @@ _PATRON_NUMERO_LARGO = re.compile(r"\b\d{8,}\b")
 # Si el agente pidió el contenido del producto, cualquier respuesta que no sea de este tipo se toma como descripción
 INTENCIONES_CONVERSACIONALES = {"saludo", "despedida", "agradecimiento", "area_responsable", "fuera_alcance",
                                 "estadisticas", "ayuda", "definicion_categoria", "definicion_subcategoria"}
+# Intenciones "generales" que se reinterpretan como orientación si el texto trae un producto reconocible
+INTENCIONES_REINTERPRETABLES = {"definicion_categoria", "definicion_subcategoria", "analizar_imagen",
+                                "desconocida", "ayuda", "campos_referencia", "ejemplo_clasificacion"}
 DESCARGO = "Es una recomendación preliminar; la valida Gobierno de Datos."
 
 
@@ -189,9 +185,19 @@ class AgentePT:
                      f"empaque={imagen['empaque']} ({imagen['confianza']:.0%})" if imagen else "sin resultado", t)
 
         # 4. Capa deliberativa
-        t = time.perf_counter()
         if imagen and imagen["concluyente"]:
             estado.ultimo_empaque = imagen
+
+        # 4a. Reinterpretación: pregunta general que en realidad trae un producto reconocible
+        if texto and intencion in INTENCIONES_REINTERPRETABLES:
+            t = time.perf_counter()
+            previa = self.chatbot.orientar(texto)
+            if previa.get("estado") in ("recomendacion", "abstencion"):
+                paso("deliberativa", "reinterpretación",
+                     f"'{intencion}' -> orientar_clasificacion (el texto contiene un producto reconocible)", t)
+                intencion = "orientar_clasificacion"
+
+        t = time.perf_counter()
         plan = self._planear(intencion, texto, imagen, estado)
         paso("deliberativa", "planificador", "plan: " + " -> ".join(plan), t)
         return self._ejecutar(plan, texto, intencion, confianza, top3, imagen, estado, traza, paso, t0)
